@@ -1,1 +1,570 @@
+<title>About Us | Fairy Cake & Pastry</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+    /* =========================
+       GENERAL
+    ========================= */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "DM Sans", sans-serif;
+        background-color: #FAF0F5;
+        color: #47092A;
+        line-height: 1.6;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    header {
+        background-color: #5E0F33;
+        color: white;
+        padding: 20px 7%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo {
+        line-height: 1;
+    }
+
+    .logo h1 {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-size: 30px;
+        font-weight: 400;
+    }
+
+    .logo p {
+        font-size: 9px;
+        letter-spacing: 1px;
+        margin-top: 4px;
+    }
+
+    nav {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 14px;
+        color: white;
+        padding-bottom: 6px;
+    }
+
+    nav a:hover {
+        border-bottom: 2px solid #FBDEEA;
+    }
+
+    nav a.active {
+        border-bottom: 2px solid white;
+    }
+
+
+    /* =========================
+       PAGE INTRO
+    ========================= */
+
+    .page-intro {
+        background-color: #FBDEEA;
+        text-align: center;
+        padding: 55px 20px;
+    }
+
+    .small-title {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+    }
+
+    .page-intro h2 {
+        font-size: 42px;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .page-intro .subtitle {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-size: 22px;
+    }
+
+
+    /* =========================
+       OUR STORY
+    ========================= */
+
+    .story {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 60px 7%;
+        background-color: white;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+    }
+
+    .story-image img {
+        width: 100%;
+        height: 330px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .story-content h2 {
+        font-size: 32px;
+        margin-bottom: 5px;
+    }
+
+    .story-content h3 {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-weight: 400;
+        font-size: 23px;
+        color: #841649;
+        margin-bottom: 20px;
+    }
+
+    .story-content p {
+        font-size: 15px;
+        color: #4d3b43;
+        margin-bottom: 15px;
+    }
+
+
+    /* =========================
+       VISION & MISSION
+    ========================= */
+
+    .vision-mission {
+        background-color: #5E0F33;
+        color: white;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+        padding: 45px 8%;
+    }
+
+    .vision,
+    .mission {
+        padding: 10px 45px;
+    }
+
+    .vision {
+        border-right: 1px solid rgba(255,255,255,0.5);
+    }
+
+    .vision h2,
+    .mission h2 {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-weight: 400;
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .vision p,
+    .mission p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+
+    /* =========================
+       PRODUCTS CTA
+    ========================= */
+
+    .cta {
+        padding: 40px 8%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .cta h2 {
+        font-size: 25px;
+        margin-bottom: 5px;
+    }
+
+    .
+cta p {
+        font-size: 14px;
+    }
+
+    .cta-button {
+        background-color: #841649;
+        color: white;
+        padding: 13px 25px;
+        border-radius: 30px;
+        font-size: 14px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .cta-button:hover {
+        background-color: #47092A;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+        background-color: #47092A;
+        color: white;
+        padding: 25px 7%;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer-logo h2 {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-weight: 400;
+        font-size: 25px;
+    }
+
+    .footer-logo p {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .footer-right {
+        text-align: right;
+    }
+
+    .footer-links {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .footer-note {
+        font-size: 10px;
+        opacity: 0.8;
+    }
+
+
+    /* =========================
+       RESPONSIVE
+    ========================= */
+
+    @media (max-width: 768px) {
+
+        header {
+            flex-direction: column;
+            gap: 20px;
+            text-align: center;
+        }
+
+        nav {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .page-intro h2 {
+            font-size: 34px;
+        }
+
+        .story {
+            grid-template-columns: 1fr;
+            padding: 40px 7%;
+        }
+
+        .story-image img {
+            height: 280px;
+        }
+
+        .vision-mission {
+            grid-template-columns: 1fr;
+            padding: 35px 7%;
+        }
+
+        .vision {
+            border-right: none;
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+            padding: 10px 0 30px;
+            margin-bottom: 20px;
+        }
+
+        .mission {
+            padding: 10px 0;
+        }
+
+        .cta {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        footer {
+            flex-direction: column;
+            gap: 20px;
+            text-align: center;
+        }
+
+        .footer-right {
+            text-align: center;
+        }
+    }
+
+</style>
+<!-- =========================
+     NAVIGATION BAR
+========================== -->
+
+<header>
+
+    <div class="logo">
+        <h1>Fairy</h1>
+        <p>CAKE &amp; PASTRY</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+
+        <a href="about.html" class="active">
+            About Us
+        </a>
+
+        <a href="products.html">
+            Products
+        </a>
+
+        <a href="news.html">
+            News &amp; Promotions
+        </a>
+
+        <a href="contact.html">
+            Contact Us
+        </a>
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     PAGE INTRO
+========================== -->
+
+<section class="page-intro">
+
+    <p class="small-title">
+        GET TO KNOW US
+    </p>
+
+    <h2>
+        About Fairy
+    </h2>
+
+    <p class="subtitle">
+        A story worth sharing.
+    </p>
+
+</section>
+
+
+<!-- =========================
+     OUR STORY
+========================== -->
+
+<section class="story">
+
+    <div class="story-image">
+
+        <!--
+        Replace this image with your actual
+        Fairy Cake & Pastry bakery/team photo.
+
+        Example:
+        images/fairy-bakery.jpg
+        -->
+
+        <img src="images/fairy-bakery.jpg"
+             alt="Fairy Cake & Pastry bakery">
+
+    </div>
+
+
+    <div class="story-content">
+
+        <h2>
+            Our Story
+        </h2>
+
+        <h3>
+            A journey of sweetness.
+        </h3>
+
+        <!--
+        EDIT THIS CONTENT ACCORDING TO
+        THE VERIFIED INFORMATION ABOUT
+        YOUR ORGANISATION.
+        -->
+
+        <p>
+            Fairy Cake &amp; Pastry is a bakery that brings
+            together a love for baking and a passion for
+            creating delicious treats for every occasion.
+        </p>
+
+        <p>
+            From cakes and pastries to freshly baked breads,
+          our products are prepared to add a little more
+            sweetness to everyday moments and special
+            celebrations.
+        </p>
+
+        <p>
+            Our journey continues as we strive to provide
+            quality products and a pleasant experience for
+            every customer.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     VISION & MISSION
+========================== -->
+
+<section class="vision-mission">
+
+    <div class="vision">
+
+        <h2>
+            Our Vision
+        </h2>
+
+        <!-- Replace with verified organisation vision -->
+
+        <p>
+            To be a trusted bakery that brings quality,
+            creativity and sweetness to every occasion.
+        </p>
+
+    </div>
+
+
+    <div class="mission">
+
+        <h2>
+            Our Mission
+        </h2>
+
+        <!-- Replace with verified organisation mission -->
+
+        <p>
+            To create delicious cakes, breads and pastries
+            while delivering quality products and a
+            satisfying experience to our customers.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PRODUCTS CTA
+========================== -->
+
+<section class="cta">
+
+    <div>
+
+        <h2>
+            Discover the Fairy collection.
+        </h2>
+
+        <p>
+            Explore cakes, breads and pastries.
+        </p>
+
+    </div>
+
+
+    <a href="products.html" class="cta-button">
+        Our Products
+    </a>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================== -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>
+            Fairy
+        </h2>
+
+        <p>
+            CAKE &amp; PASTRY
+        </p>
+
+    </div>
+
+
+    <div class="footer-right">
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            &nbsp; / &nbsp;
+
+            <a href="about.html">About Us</a>
+            &nbsp; / &nbsp;
+
+            <a href="products.html">Products</a>
+            &nbsp; / &nbsp;
+
+            <a href="news.html">News</a>
+            &nbsp; / &nbsp;
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p class="footer-note">
+            Unofficial student website project • IMD318
+        </p>
+
+    </div>
+
+</footer>
+
 
