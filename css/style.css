@@ -9,18 +9,10 @@
     box-sizing: border-box;
 }
 
-:root {
-    --burgundy: #5E0F33;
-    --soft-pink: #FBDEEA;
-    --dark-plum: #4A102C;
-    --white: #FFFFFF;
-    --light-pink: #FFF0F5;
-}
-
 body {
     font-family: Arial, sans-serif;
-    background-color: var(--soft-pink);
-    color: var(--dark-plum);
+    background-color: #fffaf7;
+    color: #4a3636;
     line-height: 1.6;
 }
 
@@ -38,22 +30,23 @@ a {
 ========================= */
 
 header {
-    background-color: var(--burgundy);
-    color: var(--white);
-    padding: 20px 5%;
-    text-align: center;
+    background-color: #650d32;
+    color: white;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 header h1 {
-    color: var(--white);
-    font-family: Georgia, serif;
-    font-style: italic;
+    color: white;
     font-size: 32px;
-    margin-bottom: 5px;
+    margin-bottom: 0;
 }
 
 header p {
-    color: var(--white);
+    color: white;
+    font-size: 11px;
 }
 
 /* =========================
@@ -63,29 +56,29 @@ header p {
 nav {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
     gap: 25px;
-    margin-top: 18px;
+    margin-top: 0;
 }
 
 nav a {
-    color: var(--white);
+    color: white;
     font-weight: normal;
-    font-size: 16px;
     padding: 8px 5px;
     transition: 0.3s;
 }
 
 nav a:hover,
 nav a.active {
-    color: var(--white);
-    border-bottom: 2px solid var(--white);
+    color: #f9dce8;
+    border-bottom: 2px solid #f9dce8;
 }
 
 nav a:focus-visible,
 button:focus-visible,
 a:focus-visible {
-    outline: 3px solid var(--white);
+    outline: 3px solid #9b4968;
     outline-offset: 4px;
 }
 
@@ -96,15 +89,10 @@ a:focus-visible {
 main {
     min-height: 70vh;
     padding: 35px 5%;
-    background-color: var(--soft-pink);
-}
-
-h1, h2, h3 {
-    color: var(--dark-plum);
-    font-family: Arial, sans-serif;
 }
 
 h2 {
+    color: #a34c70;
     margin-bottom: 15px;
 }
 
@@ -112,36 +100,56 @@ section {
     margin-bottom: 35px;
 }
 
-/* PAGE INTRODUCTION */
+/* =========================
+   5. PAGE BANNER
+   HOME & NEWS PAGES
+========================= */
 
-.page-hero {
-    background-color: var(--soft-pink);
-    color: var(--dark-plum);
+.page-banner {
+    background-color: #f9dce8;
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 65px 20px;
+    padding: 50px 20px;
+    margin: -35px -5% 40px;
 }
 
-.page-hero h1 {
-    font-size: 48px;
-    margin: 20px 0;
+.banner-label {
+    color: #650d32;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
 }
 
-.page-hero .subtitle {
+.page-banner h1 {
+    color: #4b102c;
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.banner-subtitle {
+    color: #4b102c;
     font-family: Georgia, serif;
+    font-size: 27px;
     font-style: italic;
-    font-size: 28px;
-    color: var(--dark-plum);
 }
 
 /* =========================
-   5. BUTTONS
+   6. BUTTONS
 ========================= */
 
 button,
 .btn {
     display: inline-block;
-    background-color: var(--burgundy);
-    color: var(--white);
+    background-color: #b65c7d;
+    color: white;
     padding: 12px 22px;
     border: none;
     border-radius: 25px;
@@ -152,14 +160,12 @@ button,
 
 button:hover,
 .btn:hover {
-    background-color: var(--dark-plum);
+    background-color: #8e3f5e;
 }
 
 /* =========================
-   6. IMAGE STYLING
+   7. IMAGE STYLING
 ========================= */
-
-/* HERO BANNER IMAGE */
 
 .hero-image {
     width: 100%;
@@ -169,18 +175,15 @@ button:hover,
     border-radius: 15px;
 }
 
-/* OTHER CONTENT IMAGES */
-
 .content-image {
     width: 100%;
-    height: 280px;
+    max-height: 280px;
     object-fit: cover;
-    object-position: center;
     border-radius: 12px;
 }
 
 /* =========================
-   7. CARD LAYOUT
+   8. CARD LAYOUT
 ========================= */
 
 .card-container,
@@ -194,8 +197,7 @@ button:hover,
 .card,
 .news-card,
 .product-card {
-    background-color: var(--white);
-    color: var(--dark-plum);
+    background-color: white;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
@@ -214,14 +216,9 @@ button:hover,
     padding: 20px;
 }
 
-.card h3,
-.news-card h3,
-.product-card h3 {
-    color: var(--burgundy);
-}
-
 /* =========================
-   8. FEATURED PRODUCT IMAGES
+   9. FEATURED PRODUCTS
+   SAME IMAGE SIZE
 ========================= */
 
 .product-card {
@@ -243,19 +240,11 @@ button:hover,
 }
 
 /* =========================
-   9. NEWS & ACTIVITIES
+   10. NEWS & ACTIVITIES
 ========================= */
 
 .news-section {
-    background-color: var(--soft-pink);
-    color: var(--dark-plum);
-    padding: 45px 5%;
     text-align: center;
-}
-
-.news-section h2 {
-    color: var(--dark-plum);
-    font-size: 30px;
 }
 
 .news-card {
@@ -264,25 +253,21 @@ button:hover,
 }
 
 .news-card h3 {
+    color: #9b4968;
     margin-bottom: 12px;
 }
 
 .news-card p {
-    line-height: 1.7;
     margin-bottom: 15px;
 }
 
 .news-card a {
-    color: var(--burgundy);
+    color: #9b4968;
     font-weight: bold;
 }
 
-.news-card a:hover {
-    text-decoration: underline;
-}
-
 /* =========================
-   10. CONTACT FORM
+   11. CONTACT FORM
 ========================= */
 
 form {
@@ -314,27 +299,32 @@ textarea {
 input:focus,
 textarea:focus,
 select:focus {
-    outline: 2px solid var(--burgundy);
-    border-color: var(--burgundy);
+    outline: 2px solid #b65c7d;
+    border-color: #b65c7d;
 }
 
 /* =========================
-   11. FOOTER
+   12. FOOTER
 ========================= */
 
 footer {
-    background-color: var(--burgundy);
-    color: var(--white);
+    background-color: #650d32;
+    color: white;
     text-align: center;
     padding: 20px;
     margin-top: 30px;
 }
 
 /* =========================
-   12. RESPONSIVE DESIGN
+   13. RESPONSIVE DESIGN
 ========================= */
 
 @media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
 
     header h1 {
         font-size: 26px;
@@ -362,12 +352,16 @@ footer {
         height: 230px;
     }
 
-    .page-hero h1 {
-        font-size: 36px;
+    .page-banner h1 {
+        font-size: 40px;
     }
 }
 
 @media (max-width: 500px) {
+
+    header {
+        flex-direction: column;
+    }
 
     nav {
         flex-direction: column;
@@ -392,11 +386,17 @@ footer {
         height: 220px;
     }
 
-    .page-hero h1 {
-        font-size: 30px;
+    .page-banner {
+        min-height: 260px;
+        padding: 40px 15px;
+        margin: -25px -15px 35px;
     }
 
-    .page-hero .subtitle {
-        font-size: 22px;
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .banner-subtitle {
+        font-size: 21px;
     }
 }
