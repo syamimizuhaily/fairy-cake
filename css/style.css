@@ -400,3 +400,267 @@ footer {
         font-size: 21px;
     }
 }
+
+/* =========================
+   NEWS PAGE DESIGN
+========================= */
+
+/* HEADER */
+.main-header {
+    background-color: #650d32;
+    min-height: 87px;
+    padding: 10px 5.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header .logo h1 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: normal;
+    line-height: 1;
+    margin: 0;
+}
+
+.main-header .logo p {
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.main-header nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+}
+
+.main-header nav a {
+    color: white;
+    font-size: 16px;
+    font-weight: normal;
+    padding: 8px 0;
+}
+
+.main-header nav a:hover,
+.main-header nav a.active {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+/* PAGE BANNER */
+.page-banner {
+    background-color: #f9dce8;
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 0;
+}
+
+.banner-label {
+    color: #650d32;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.page-banner h1 {
+    color: #4b102c;
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.banner-subtitle {
+    color: #4b102c;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
+}
+
+/* NEWS MAIN CONTENT */
+.news-page {
+    padding: 45px 5%;
+}
+
+.news-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.news-intro h2 {
+    color: #650d32;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.news-intro p {
+    color: #704c58;
+    line-height: 1.8;
+}
+
+/* NEWS GRID */
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 55px;
+}
+
+.news-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.news-content {
+    padding: 22px;
+}
+
+.news-date {
+    color: #a34c70;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.news-content h3 {
+    color: #650d32;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.news-content p {
+    color: #704c58;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.news-content a {
+    color: #9b4968;
+    font-weight: bold;
+}
+
+.news-content a:hover {
+    text-decoration: underline;
+}
+
+/* BOTTOM PROMOTION SECTION */
+.news-bottom {
+    background-color: #f9dce8;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 10px;
+}
+
+.news-bottom h2 {
+    color: #650d32;
+    font-size: 26px;
+}
+
+.news-bottom p {
+    margin-bottom: 20px;
+    color: #704c58;
+}
+
+.news-button {
+    display: inline-block;
+    background-color: #650d32;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.news-button:hover {
+    background-color: #9b4968;
+}
+
+/* FOOTER */
+footer {
+    background-color: #650d32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: white;
+    margin: 4px 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .main-header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .news-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .page-banner h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .main-header nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .news-container {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner {
+        min-height: 260px;
+        padding: 35px 15px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .banner-subtitle {
+        font-size: 21px;
+    }
+
+    .news-card img {
+        height: 220px;
+    }
+}
