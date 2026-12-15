@@ -1,3 +1,4 @@
+
 /* =========================
    1. GENERAL STYLING
 ========================= */
@@ -9,9 +10,9 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fffaf7;
-    color: #4a3636;
+    font-family: "DM Sans", sans-serif;
+    background-color: #FAF0F5;
+    color: #47092A;
     line-height: 1.6;
 }
 
@@ -22,51 +23,60 @@ img {
 
 a {
     text-decoration: none;
+    color: inherit;
 }
 
 /* =========================
-   2. HEADER
+   2. HEADER / NAVIGATION
+   EXACTLY LIKE ABOUT US PAGE
 ========================= */
 
 header {
-    background-color: #f7dce5;
-    padding: 20px;
-    text-align: center;
+    background-color: #5E0F33;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-header h1 {
-    color: #9b4968;
-    font-size: 32px;
-    margin-bottom: 5px;
+.logo {
+    line-height: 1;
 }
 
-header p {
-    color: #704c58;
+.logo h1 {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 30px;
+    font-weight: 400;
+    color: white;
 }
 
-/* =========================
-   3. NAVIGATION BAR
-========================= */
+.logo p {
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: 4px;
+    color: white;
+}
 
 nav {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin-top: 18px;
+    gap: 30px;
+    align-items: center;
 }
 
 nav a {
-    color: #4a3636;
-    font-weight: bold;
-    padding: 8px 5px;
-    transition: 0.3s;
+    font-size: 14px;
+    color: white;
+    padding-bottom: 6px;
 }
 
-nav a:hover,
+nav a:hover {
+    border-bottom: 2px solid #FBDEEA;
+}
+
 nav a.active {
-    color: #a34c70;
-    border-bottom: 2px solid #a34c70;
+    border-bottom: 2px solid white;
 }
 
 nav a:focus-visible,
@@ -77,178 +87,262 @@ a:focus-visible {
 }
 
 /* =========================
+   3. PAGE BANNER
+========================= */
+
+.page-banner {
+    background-color: #FBDEEA;
+    text-align: center;
+    padding: 55px 20px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    color: #47092A;
+}
+
+.page-banner h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #47092A;
+    margin-bottom: 5px;
+}
+
+.banner-subtitle {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 22px;
+    color: #47092A;
+}
+
+/* =========================
    4. MAIN CONTENT
 ========================= */
 
 main {
     min-height: 70vh;
-    padding: 35px 5%;
-}
-
-h2 {
-    color: #a34c70;
-    margin-bottom: 15px;
+    padding: 45px 7%;
 }
 
 section {
     margin-bottom: 35px;
 }
 
-/* =========================
-   5. BUTTONS
-========================= */
-
-button,
-.btn {
-    display: inline-block;
-    background-color: #b65c7d;
-    color: white;
-    padding: 12px 22px;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    font-size: 15px;
-    transition: 0.3s;
-}
-
-button:hover,
-.btn:hover {
-    background-color: #8e3f5e;
+h2 {
+    font-family: "DM Sans", sans-serif;
+    color: #47092A;
+    margin-bottom: 15px;
 }
 
 /* =========================
-   6. IMAGE STYLING
+   5. NEWS INTRODUCTION
 ========================= */
 
-/* HERO BANNER IMAGE */
-
-.hero-image {
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 15px;
+.news-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
 }
 
-/* OTHER CONTENT IMAGES */
+.news-intro h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #47092A;
+}
 
-.content-image {
-    width: 100%;
-    max-height: 280px;
-    object-fit: cover;
-    border-radius: 12px;
+.news-intro p {
+    font-size: 14px;
+    color: #4d3b43;
+    line-height: 1.8;
 }
 
 /* =========================
-   7. CARD LAYOUT
+   6. NEWS CARDS
 ========================= */
 
-.card-container,
-.news-container,
-.product-container {
+.news-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
+    margin-bottom: 55px;
 }
 
-.card,
-.news-card,
-.product-card {
+.news-card {
     background-color: white;
-    border-radius: 12px;
+    border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s;
 }
 
-.card:hover,
-.news-card:hover,
-.product-card:hover {
+.news-card:hover {
     transform: translateY(-5px);
 }
 
-.card-content,
-.news-content,
-.product-content {
-    padding: 20px;
+.news-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.news-content {
+    padding: 22px;
+}
+
+.news-date {
+    color: #841649;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.news-content h3 {
+    font-family: "DM Sans", sans-serif;
+    color: #47092A;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.news-content p {
+    color: #4d3b43;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.news-content a {
+    color: #841649;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.news-content a:hover {
+    text-decoration: underline;
 }
 
 /* =========================
-   8. CONTACT FORM
+   7. BOTTOM PROMOTION
 ========================= */
 
-form {
-    max-width: 600px;
-    margin: 20px auto;
+.news-bottom {
+    background-color: #FBDEEA;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 10px;
 }
 
-label {
-    display: block;
-    margin: 12px 0 5px;
-    font-weight: bold;
+.news-bottom h2 {
+    color: #47092A;
+    font-size: 26px;
+    margin-bottom: 10px;
 }
 
-input,
-textarea,
-select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #d8b9c4;
-    border-radius: 6px;
-    font-size: 15px;
+.news-bottom p {
+    color: #4d3b43;
+    font-size: 14px;
+    margin-bottom: 20px;
 }
 
-textarea {
-    min-height: 120px;
-    resize: vertical;
+.news-button {
+    display: inline-block;
+    background-color: #841649;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-input:focus,
-textarea:focus,
-select:focus {
-    outline: 2px solid #b65c7d;
-    border-color: #b65c7d;
+.news-button:hover {
+    background-color: #47092A;
 }
 
 /* =========================
-   9. FOOTER
+   8. FOOTER
 ========================= */
 
 footer {
-    background-color: #f7dce5;
-    color: #704c58;
-    text-align: center;
-    padding: 20px;
-    margin-top: 30px;
+    background-color: #47092A;
+    color: white;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo h2 {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 25px;
+    color: white;
+}
+
+.footer-logo p {
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+.footer-links {
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.footer-note {
+    font-size: 10px;
+    opacity: 0.8;
 }
 
 /* =========================
-   10. RESPONSIVE DESIGN
+   9. RESPONSIVE DESIGN
 ========================= */
 
 @media (max-width: 768px) {
 
-    header h1 {
-        font-size: 26px;
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
     }
 
     nav {
-        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
     }
 
-    nav a {
-        font-size: 14px;
+    .page-banner h1 {
+        font-size: 34px;
     }
 
-    .card-container,
-    .news-container,
-    .product-container {
+    .news-container {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* HERO IMAGE ON TABLET */
-    .hero-image {
-        height: 280px;
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-right {
+        text-align: center;
     }
 }
 
@@ -256,56 +350,31 @@ footer {
 
     nav {
         flex-direction: column;
-        gap: 5px;
+        gap: 8px;
     }
 
-    .card-container,
-    .news-container,
-    .product-container {
-        grid-template-columns: 1fr;
+    .page-banner {
+        padding: 40px 15px;
+        min-height: 220px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .banner-subtitle {
+        font-size: 20px;
     }
 
     main {
-        padding: 25px 15px;
+        padding: 35px 15px;
     }
 
-    /* HERO IMAGE ON MOBILE */
-    .hero-image {
-        height: 280px;
+    .news-container {
+        grid-template-columns: 1fr;
     }
-}
 
-/* SAME IMAGE SIZE - OUR FEATURED PRODUCTS */
-
-.product-card img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
-
-/* Make product cards consistent */
-.product-card {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-}
-
-.product-content {
-    flex-grow: 1;
-}
-
-/* Responsive image size */
-@media (max-width: 768px) {
-    .product-card img {
-        height: 230px;
-    }
-}
-
-@media (max-width: 500px) {
-    .product-card img {
+    .news-card img {
         height: 220px;
     }
 }
-edit this css
