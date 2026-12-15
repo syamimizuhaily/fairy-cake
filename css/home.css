@@ -1,0 +1,319 @@
+
+/* =========================
+   1. MAIN CONTENT
+========================= */
+
+main {
+    background-color: #FAF0F5;
+}
+
+section {
+    margin-bottom: 0;
+}
+
+/* =========================
+   2. HERO SECTION
+========================= */
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 65px 7%;
+    background-color: #FBDEEA;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    font-weight: 400;
+    color: #47092A;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #4d3b43;
+    max-width: 500px;
+}
+
+.hero-picture {
+    flex: 1;
+}
+
+.hero-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* =========================
+   3. ABOUT INTRODUCTION
+========================= */
+
+.home-about {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.home-about h2,
+.featured-section h2,
+.why-choose h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #47092A;
+    margin-bottom: 25px;
+}
+
+.about-home-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    text-align: left;
+}
+
+.content-image {
+    width: 45%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-home-content p {
+    flex: 1;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #4d3b43;
+}
+
+/* =========================
+   4. BUTTONS
+========================= */
+
+.btn {
+    display: inline-block;
+    background-color: #841649;
+    color: white;
+    padding: 13px 27px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #47092A;
+}
+
+/* =========================
+   5. FEATURED PRODUCTS
+========================= */
+
+.featured-section {
+    padding: 65px 7%;
+    text-align: center;
+    background-color: #FBDEEA;
+}
+
+.featured-section > p {
+    font-size: 14px;
+    color: #4d3b43;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-content {
+    padding: 20px;
+}
+
+.product-content h3 {
+    font-size: 19px;
+    color: #47092A;
+    margin-bottom: 10px;
+}
+
+.product-content p {
+    font-size: 14px;
+    color: #4d3b43;
+    line-height: 1.7;
+}
+
+/* =========================
+   6. WHY CHOOSE US
+========================= */
+
+.why-choose {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-content h3 {
+    font-size: 18px;
+    color: #841649;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #4d3b43;
+    line-height: 1.7;
+}
+
+/* =========================
+   7. CONTACT SECTION
+========================= */
+
+.home-contact {
+    background-color: #FBDEEA;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.home-contact h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #47092A;
+    margin-bottom: 12px;
+}
+
+.home-contact p {
+    font-size: 14px;
+    color: #4d3b43;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   8. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 7%;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        margin: 0 auto;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .about-home-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content-image {
+        width: 100%;
+        height: 280px;
+    }
+
+    .product-container,
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .hero-section {
+        padding: 35px 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-image {
+        height: 230px;
+    }
+
+    .home-about,
+    .featured-section,
+    .why-choose {
+        padding: 45px 20px;
+    }
+
+    .home-about h2,
+    .featured-section h2,
+    .why-choose h2 {
+        font-size: 27px;
+    }
+
+    .product-container,
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: 230px;
+    }
+
+    .home-contact h2 {
+        font-size: 25px;
+    }
+}
