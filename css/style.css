@@ -28,7 +28,7 @@ a {
 
 /* =========================
    2. HEADER / NAVIGATION
-   SAME AS ABOUT US PAGE
+   EXACTLY LIKE ABOUT US PAGE
 ========================= */
 
 header {
@@ -110,6 +110,7 @@ a:focus-visible {
 }
 
 .page-banner h1 {
+    font-family: "DM Sans", sans-serif;
     font-size: 42px;
     font-weight: 600;
     color: #47092A;
@@ -137,6 +138,7 @@ section {
 }
 
 h2 {
+    font-family: "DM Sans", sans-serif;
     color: #47092A;
     margin-bottom: 15px;
 }
@@ -206,6 +208,7 @@ h2 {
 }
 
 .news-content h3 {
+    font-family: "DM Sans", sans-serif;
     color: #47092A;
     font-size: 20px;
     margin-bottom: 12px;
@@ -268,7 +271,6 @@ h2 {
 
 /* =========================
    8. FOOTER
-   SAME AS ABOUT US PAGE
 ========================= */
 
 footer {
