@@ -273,41 +273,40 @@ h2 {
    8. FOOTER
 ========================= */
 footer {
-        background-color: #47092A;
-        color: white;
+    background-color: #47092A;
+    color: white;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        padding: 25px 7%;
+.footer-logo h2 {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 25px;
+    color: white;
+}
 
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-    }
+.footer-logo p {
+    font-size: 8px;
+    letter-spacing: 1px;
+}
 
-    .footer-logo h2 {
-        font-family: "Playfair Display", serif;
-        font-style: italic;
-        font-weight: 400;
-        font-size: 25px;
-    }
+.footer-right {
+    text-align: right;
+}
 
-    .footer-logo p {
-        font-size: 8px;
-        letter-spacing: 1px;
-    }
+.footer-links {
+    font-size: 12px;
+    margin-bottom: 8px;
+}
 
-    .footer-right {
-        text-align: right;
-    }
-
-    .footer-links {
-        font-size: 12px;
-        margin-bottom: 8px;
-    }
-
-    .footer-note {
-        font-size: 10px;
-        opacity: 0.8;
-    }
+.footer-note {
+    font-size: 10px;
+    opacity: 0.8;
+}
 
 
 
