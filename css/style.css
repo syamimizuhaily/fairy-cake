@@ -378,4 +378,12 @@ footer {
     .news-card img {
         height: 220px;
     }
+
+   .disclaimer {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+    padding: 0 15px;
+    line-height: 1.6;
+   }
 }
