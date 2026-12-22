@@ -317,3 +317,15 @@ section {
         font-size: 25px;
     }
 }
+
+/* =========================
+   9. HOME PAGE DISCLAIMER 
+========================= */
+footer .disclaimer {
+    display: block;
+    color: #FBDEEA;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+    line-height: 1.6;
+}
