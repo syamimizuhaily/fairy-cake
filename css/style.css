@@ -308,10 +308,23 @@ footer {
     opacity: 0.8;
 }
 
+/* =========================
+   9. HOME PAGE DISCLAIMER 
+========================= */
+footer .disclaimer {
+    display: block;
+    width: 100%;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+    padding: 0 15px;
+    line-height: 1.6;
+    color: #FBDEEA;
+}
 
 
 /* =========================
-   9. RESPONSIVE DESIGN
+   10. RESPONSIVE DESIGN
 ========================= */
 
 @media (max-width: 768px) {
@@ -378,12 +391,4 @@ footer {
     .news-card img {
         height: 220px;
     }
-
-   .disclaimer {
-    font-size: 12px;
-    text-align: center;
-    margin-top: 15px;
-    padding: 0 15px;
-    line-height: 1.6;
-   }
 }
