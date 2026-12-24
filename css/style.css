@@ -281,18 +281,20 @@ footer {
     align-items: center;
 }
 
-.footer-logo h2 {
-    font-family: "Playfair Display", serif;
-    font-style: italic;
-    font-weight: 400;
-    font-size: 25px;
-    color: white;
+  .footer-logo {
+   font-family: 'Playfair Display', serif;
+   font-size: 25px;
+   font-style: italic;
 }
 
-.footer-logo p {
-    font-size: 8px;
-    letter-spacing: 1px;
+ .footer-logo span {
+   display: block;
+   font-family: 'DM Sans', sans-serif;
+   font-size: 9px;
+   font-style: normal;
+   letter-spacing: 2px;
 }
+
 
 .footer-right {
     text-align: right;
