@@ -297,33 +297,40 @@
         footer {
             background-color: #47092A;
             color: #FFFFFF;
-            padding: 22px 7%;
+            padding: 28px 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 20px;
+            gap: 25px;
         }
 
         .footer-logo {
             color: #FFFFFF;
             font-family: 'Playfair Display', serif;
-            font-size: 25px;
+            font-size: 28px;
             font-style: italic;
+            flex-shrink: 0;
         }
 
         .footer-logo span {
             display: block;
             font-family: 'DM Sans', sans-serif;
-            font-size: 9px;
+            font-size: 10px;
             font-style: normal;
             letter-spacing: 2px;
+        }
+
+        .footer-right {
+            flex: 1;
+            min-width: 0;
+            text-align: right;
         }
 
         .footer-links a {
             color: #FFFFFF;
             text-decoration: none;
-            font-size: 12px;
+            font-size: 14px;
             margin: 0 5px;
         }
 
@@ -331,12 +338,11 @@
             text-decoration: underline;
         }
 
-        .copyright {
-            text-align: center;
-            background-color: #5E0F33;
+        footer .footer-note {
             color: #E9C9D9;
-            padding: 12px;
-            font-size: 11px;
+            font-size: 12px;
+            line-height: 1.6;
+            margin-top: 12px;
         }
 
         /* MOBILE RESPONSIVE */
@@ -375,7 +381,13 @@
                 flex-direction: column;
                 text-align: center;
             }
+
+            .footer-right {
+                text-align: center;
+                width: 100%;
+            }
         }
+
     </style>
 
 </head>
@@ -422,6 +434,7 @@
             </p>
 
             <div class="info-item">
+
                 <h3>Location</h3>
 
                 <p>
@@ -429,19 +442,25 @@
                     Kawasan Perindustrian,
                     08000 Sungai Petani, Kedah
                 </p>
+
             </div>
 
             <div class="info-item">
+
                 <h3>Phone</h3>
                 <p>04-4428000</p>
+
             </div>
 
             <div class="info-item">
+
                 <h3>Email</h3>
                 <p>admin@fairy.com.my</p>
+
             </div>
 
             <div class="info-item">
+
                 <h3>Opening Hours</h3>
 
                 <p>
@@ -449,6 +468,7 @@
                     <br>
                     Sunday: Closed
                 </p>
+
             </div>
 
             <!-- FACEBOOK AND WHATSAPP -->
@@ -505,6 +525,7 @@
                    rel="noopener noreferrer">
 
                     Open in Google Maps
+
                 </a>
 
             </div>
@@ -582,26 +603,25 @@
             <span>CAKE &amp; PASTRY</span>
         </div>
 
-        <div class="footer-links">
+        <div class="footer-right">
 
-            <a href="index.html">Home</a> /
-            <a href="about.html">About Us</a> /
-            <a href="products.html">Products</a> /
-            <a href="news.html">News</a> /
-            <a href="contact.html">Contact</a>
+            <div class="footer-links">
+
+                <a href="index.html">Home</a> /
+                <a href="about.html">About Us</a> /
+                <a href="products.html">Products</a> /
+                <a href="news.html">News</a> /
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <p class="footer-note">
+                Disclaimer: This website is developed for educational purposes only as part of an academic project (IMD318). It is not an official website of Fairy Cake &amp; Pastry.
+            </p>
 
         </div>
 
     </footer>
-
-    <!-- COPYRIGHT AND DISCLAIMER -->
-    <div class="copyright">
-
- <p class="footer-note">
-            Disclaimer: This website is developed for educational purposes only as part of an academic project (IMD318). It is not an official website of Fairy Cake & Pastry.
-        </p>
-
-    </div>
 
     <!-- JAVASCRIPT -->
     <script>
