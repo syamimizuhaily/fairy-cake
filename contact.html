@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Fairy Cake & Pastry</title>
@@ -37,7 +36,6 @@
             font-size: 28px;
             font-style: italic;
             line-height: 1.1;
-
         }
 
         .logo span {
@@ -69,7 +67,7 @@
 
         /* PAGE TITLE */
         .page-title {
-            background-color: #FBDEEA;
+            background-color: #F8DCE8;
             text-align: center;
             padding: 45px 20px;
         }
@@ -82,7 +80,7 @@
 
         .page-title h1 {
             font-size: 42px;
-            font-weight: 600
+            font-weight: 600;
         }
 
         .page-title h2 {
@@ -95,11 +93,20 @@
 
         /* MAIN CONTACT SECTION */
         .contact-container {
-            background-color: white;
-            padding: 55px 7%;
+            background-color: #FFF7FA;
+            padding: 48px 7%;
             display: grid;
-            grid-template-columns: 1fr 1.1fr
-            gap: 35px;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+            gap: 30px;
+            align-items: start;
+        }
+
+        .contact-info {
+            min-width: 0;
+            background-color: #FFFFFF;
+            border: 1px solid #E9CBD9;
+            border-radius: 12px;
+            padding: 25px;
         }
 
         .contact-info h2,
@@ -109,7 +116,7 @@
         }
 
         .subtitle {
-            color: #806776;
+            color: #745665;
             margin-bottom: 25px;
             font-size: 14px;
         }
@@ -125,38 +132,53 @@
         }
 
         .info-item p {
-            color: #806776;
+            color: #745665;
             font-size: 14px;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
         }
 
+        /* GOOGLE MAPS */
         .map-box {
-            background-color: #FBDEEA;
-            height: 190px;
-            margin-top: 30px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
+            background-color: #F8DCE8;
+            margin-top: 24px;
+            padding: 14px;
+            border: 1px solid #E9CBD9;
+            border-radius: 10px;
             text-align: center;
-            padding: 20px;
-            border-radius: 5px;
+            overflow: hidden;
         }
 
         .map-box h3 {
-            font-size: 21px;
+            font-size: 17px;
             margin-bottom: 12px;
+            color: #5E0F33;
         }
 
-        .map-box p {
+        .map-box iframe {
+            display: block;
+            width: 100%;
+            height: 260px;
+            border: 0;
+            border-radius: 7px;
+        }
+
+        .map-link {
+            display: inline-block;
+            margin-top: 12px;
+            color: #5E0F33;
             font-size: 13px;
-            color: #806776;
+            font-weight: 600;
+            text-decoration: underline;
         }
 
         /* CONTACT FORM */
         .contact-form {
-            background-color: #FAF0F5;
+            background-color: #F8E5ED;
             padding: 25px;
-            border-radius: 7px;
+            border: 1px solid #E9CBD9;
+            border-radius: 12px;
+            min-width: 0;
         }
 
         .form-group {
@@ -174,7 +196,7 @@
         .form-group textarea {
             width: 100%;
             padding: 12px;
-            border: 1px solid #B99AAA;
+            border: 1px solid #C7A4B5;
             border-radius: 6px;
             font-family: 'DM Sans', sans-serif;
             font-size: 13px;
@@ -185,6 +207,7 @@
         .form-group input:focus,
         .form-group textarea:focus {
             border-color: #841649;
+            box-shadow: 0 0 0 3px #EFD1DF;
         }
 
         .form-group textarea {
@@ -208,7 +231,7 @@
         }
 
         .form-note {
-            color: #806776;
+            color: #745665;
             font-size: 11px;
             margin-top: 12px;
         }
@@ -271,8 +294,18 @@
             }
 
             .contact-container {
-                grid-template-columns: 1fr;
-                padding: 35px 6%;
+                grid-template-columns: minmax(0, 1fr);
+                padding: 30px 5%;
+                gap: 22px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 20px;
+            }
+
+            .map-box iframe {
+                height: 240px;
             }
 
             footer {
@@ -282,20 +315,21 @@
         }
     </style>
 </head>
+
 <body>
 
     <!-- NAVIGATION BAR -->
     <header>
         <div class="logo">
             Fairy
-            <span>CAKE & PASTRY</span>
+            <span>CAKE &amp; PASTRY</span>
         </div>
 
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="products.html">Products</a>
-            <a href="news.html">News & Promotions</a>
+            <a href="news.html">News &amp; Promotions</a>
             <a href="contact.html" class="active">Contact Us</a>
         </nav>
     </header>
@@ -309,69 +343,105 @@
 
     <!-- CONTACT INFORMATION AND FORM -->
     <section class="contact-container">
-        
+
         <!-- LEFT SIDE -->
         <div class="contact-info">
 
             <h2>Visit Our Bakery</h2>
+
             <p class="subtitle">
                 Find the right information for your visit.
             </p>
 
             <div class="info-item">
                 <h3>Location</h3>
-                <p>[6491, Jalan Ayam Didik 2/2, Kawasan Perindustrian, 08000 Sungai Petani, Kedah]</p>
+                <p>
+                    6491, Jalan Ayam Didik 2/2,
+                    Kawasan Perindustrian,
+                    08000 Sungai Petani, Kedah
+                </p>
             </div>
 
             <div class="info-item">
                 <h3>Phone</h3>
-                <p>[04-4428000]</p>
+                <p>04-4428000</p>
             </div>
 
             <div class="info-item">
                 <h3>Email</h3>
-                <p>[admin@fairy.com.my]</p>
+                <p>admin@fairy.com.my</p>
             </div>
 
             <div class="info-item">
                 <h3>Opening Hours</h3>
-                <p>[Monday – Friday : 08:00 – 18:00 Closed on weekend (Saturday & Sunday)]</p>
+                <p>
+                    Monday – Friday: 08:00 – 18:00
+                    <br>
+                    Closed on weekends (Saturday &amp; Sunday)
+                </p>
             </div>
 
-            <!-- LOCATION MAP -->
+            <!-- GOOGLE MAPS -->
             <div class="map-box">
+
                 <h3>Location Map</h3>
-                <p><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.4828377710014!2d100.52062257513992!3d5.643052932767869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304b29fa3b7cbaa5%3A0xf1e368b0433892a!2sFairy%20Food%20Industries%20Sdn%20Bhd!5e0!3m2!1sen!2smy!4v1797236826528!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+
+                <iframe
+                    title="Map showing Fairy Food Industries Sdn Bhd"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.4828377710014!2d100.52062257513992!3d5.643052932767869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304b29fa3b7cbaa5%3A0xf1e368b0433892a!2sFairy%20Food%20Industries%20Sdn%20Bhd!5e0!3m2!1sen!2smy!4v1797236826528!5m2!1sen!2smy"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+
+                <a class="map-link"
+                   href="https://www.google.com/maps/search/?api=1&amp;query=Fairy+Food+Industries+Sdn+Bhd%2C+Sungai+Petani"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open in Google Maps
+                </a>
+
             </div>
 
         </div>
 
         <!-- RIGHT SIDE: CONTACT FORM -->
         <div class="contact-form">
+
             <h2>Send an Enquiry</h2>
+
             <form id="enquiryForm">
-                
+
                 <div class="form-group">
                     <label for="name">Full Name *</label>
-                    <input type="text" id="name"
-                        placeholder="Enter your name" required>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required>
                 </div>
 
                 <div class="form-group">
                     <label for="email">Email Address *</label>
-                    <input type="email" id="email"
-                        placeholder="Enter your email" required>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
                 </div>
 
                 <div class="form-group">
                     <label for="subject">Subject</label>
-                    <input type="text" id="subject"
+                    <input
+                        type="text"
+                        id="subject"
                         placeholder="Enter a subject">
                 </div>
 
                 <div class="form-group">
                     <label for="message">Message *</label>
-                    <textarea id="message"
+                    <textarea
+                        id="message"
                         placeholder="Write your message here..."
                         required></textarea>
                 </div>
@@ -379,19 +449,23 @@
                 <button type="submit" class="submit-btn">
                     Submit Enquiry
                 </button>
-                <p class="form-note">
 
+                <p class="form-note">
                     Demonstration form only. No message is sent.
                 </p>
+
             </form>
+
         </div>
+
     </section>
 
     <!-- FOOTER -->
     <footer>
+
         <div class="footer-logo">
             Fairy
-            <span>CAKE & PASTRY</span>
+            <span>CAKE &amp; PASTRY</span>
         </div>
 
         <div class="footer-links">
@@ -403,17 +477,20 @@
         </div>
 
     </footer>
+
     <div class="copyright">
-    <p class="footer-note">
-            Disclaimer: This website is developed for educational purposes only as part of an academic project (IMD318). It is not an official website of Fairy Cake & Pastry.
-    </p>
+        <p class="footer-note">
+            Disclaimer: This website is developed for educational
+            purposes only as part of an academic project (IMD318).
+            It is not an official website of Fairy Cake &amp; Pastry.
+        </p>
     </div>
 
+    <!-- JAVASCRIPT -->
     <script>
         document.getElementById("enquiryForm").addEventListener("submit",
-           
-                    function(event) {
-                        event.preventDefault();
+            function(event) {
+                event.preventDefault();
 
                 alert("Thank you for contacting Fairy Cake & Pastry! This is a demonstration form only.");
 
@@ -421,7 +498,8 @@
             }
         );
     </script>
-<script src="js/script.js"></script>
-    
+
+    <script src="js/script.js"></script>
+
 </body>
 </html>
