@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,6 +7,9 @@
     <title>Contact Us | Fairy Cake & Pastry</title>
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- SOCIAL MEDIA ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <style>
         * {
@@ -140,6 +142,59 @@
             overflow-wrap: anywhere;
         }
 
+        /* SOCIAL MEDIA */
+        .social-media {
+            margin-top: 24px;
+        }
+
+        .social-media h3 {
+            font-size: 17px;
+            margin-bottom: 12px;
+            color: #5E0F33;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .social-links a {
+            flex: 1 1 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .facebook-btn {
+            background-color: #5E0F33;
+            color: #FFFFFF;
+        }
+
+        .facebook-btn:hover {
+            background-color: #841649;
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: #103D22;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #1EBE5D;
+        }
+
+        .social-links i {
+            font-size: 19px;
+        }
+
         /* GOOGLE MAPS */
         .map-box {
             background-color: #F8DCE8;
@@ -218,7 +273,7 @@
         }
 
         .submit-btn {
-            background-color: #5E0F33; 
+            background-color: #5E0F33;
             color: #FFFFFF;
             border: none;
             padding: 13px 22px;
@@ -396,6 +451,41 @@
                 </p>
             </div>
 
+            <!-- FACEBOOK AND WHATSAPP -->
+            <div class="social-media">
+
+                <h3>Connect With Us</h3>
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/fairybakeryandcake"
+                       class="facebook-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-facebook"
+                           aria-hidden="true"></i>
+
+                        Facebook
+
+                    </a>
+
+                    <a href="https://wa.me/60125931800"
+                       class="whatsapp-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-whatsapp"
+                           aria-hidden="true"></i>
+
+                        WhatsApp
+
+                    </a>
+
+                </div>
+
+            </div>
+
             <!-- GOOGLE MAPS -->
             <div class="map-box">
 
@@ -415,7 +505,6 @@
                    rel="noopener noreferrer">
 
                     Open in Google Maps
-
                 </a>
 
             </div>
@@ -478,7 +567,6 @@
                 <button type="submit" class="submit-btn">
                     Submit Enquiry
                 </button>
-
 
             </form>
 
