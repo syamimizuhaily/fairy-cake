@@ -26,49 +26,72 @@ a {
     color: inherit;
 }
 
+
 /* =========================
    2. HEADER / NAVIGATION
-   EXACTLY LIKE ABOUT US PAGE
 ========================= */
 
 header {
     background-color: #5E0F33;
     color: white;
-    padding: 20px 7%;
+    padding: 20px 5%;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
 }
 
 .logo {
     line-height: 1;
+    text-align: center;
 }
 
 .logo h1 {
     font-family: "Playfair Display", serif;
     font-style: italic;
-    font-size: 30px;
+    font-size: 36px;
     font-weight: 400;
     color: white;
 }
 
 .logo p {
-    font-size: 9px;
-    letter-spacing: 1px;
+    font-size: 11px;
+    letter-spacing: 2px;
     margin-top: 4px;
     color: white;
 }
 
 nav {
     display: flex;
-    gap: 30px;
+    justify-content: center;
     align-items: center;
+    width: 100%;
+    gap: 15px 25px;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 nav a {
-    font-size: 14px;
+    display: inline-block;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
     color: white;
-    padding-bottom: 6px;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
 }
 
 nav a:hover {
