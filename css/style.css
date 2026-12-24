@@ -30,68 +30,44 @@ a {
 /* =========================
    2. HEADER / NAVIGATION
 ========================= */
-
 header {
     background-color: #5E0F33;
     color: white;
-    padding: 20px 5%;
+    padding: 20px 7%;
     display: flex;
-    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 25px;
-    text-align: center;
+    justify-content: space-between;
 }
 
 .logo {
     line-height: 1;
-    text-align: center;
 }
 
 .logo h1 {
     font-family: "Playfair Display", serif;
     font-style: italic;
-    font-size: 36px;
+    font-size: 30px;
     font-weight: 400;
     color: white;
 }
 
 .logo p {
-    font-size: 11px;
-    letter-spacing: 2px;
+    font-size: 9px;
+    letter-spacing: 1px;
     margin-top: 4px;
     color: white;
 }
 
 nav {
     display: flex;
-    justify-content: center;
+    gap: 30px;
     align-items: center;
-    width: 100%;
-    gap: 15px 25px;
-    flex-wrap: wrap;
-}
-
-nav ul {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px 25px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
 }
 
 nav a {
-    display: inline-block;
-    font-family: "DM Sans", sans-serif;
-    font-size: 18px;
+    font-size: 14px;
     color: white;
-    padding: 8px 0;
-    border-bottom: 2px solid transparent;
-    white-space: nowrap;
+    padding-bottom: 6px;
 }
 
 nav a:hover {
@@ -108,6 +84,7 @@ a:focus-visible {
     outline: 3px solid #9b4968;
     outline-offset: 4px;
 }
+
 
 /* =========================
    3. PAGE BANNER
