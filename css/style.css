@@ -365,7 +365,7 @@ footer .disclaimer {
 @media (max-width: 500px) {
 
     nav {
-        flex-direction: column;
+        flex-direction: row;
         gap: 8px;
     }
 
