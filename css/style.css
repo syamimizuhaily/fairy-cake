@@ -27,20 +27,23 @@ a {
 
 /* =========================
    2. HEADER / NAVIGATION
-   EXACTLY LIKE ABOUT US PAGE
 ========================= */
+
 
 header {
     background-color: #5E0F33;
     color: white;
     padding: 20px 7%;
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
 }
 
 .logo {
     line-height: 1;
+    text-align: left;
+    flex-shrink: 0;
 }
 
 .logo h1 {
@@ -65,9 +68,11 @@ nav {
 }
 
 nav a {
+    display: inline-block;
     font-size: 14px;
     color: white;
     padding-bottom: 6px;
+    border-bottom: 2px solid transparent;
 }
 
 nav a:hover {
@@ -83,6 +88,74 @@ button:focus-visible,
 a:focus-visible {
     outline: 3px solid #9b4968;
     outline-offset: 4px;
+}
+
+/* =========================
+   MOBILE HEADER
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 25px 15px;
+        gap: 20px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 36px;
+    }
+
+    .logo p {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    nav {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px 20px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px 20px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav a {
+        font-size: 16px;
+        padding: 8px 0;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 500px) {
+
+    nav,
+    nav ul {
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
 }
 
 /* =========================
@@ -359,13 +432,15 @@ footer .disclaimer {
 
 @media (max-width: 768px) {
 
-    /* Header */
+    /* Mobile Header */
 
     header {
         display: flex;
         flex-direction: column;
         align-items: center;
+        justify-content: center;
         gap: 20px;
+        padding: 25px 15px;
         text-align: center;
     }
 
@@ -373,11 +448,25 @@ footer .disclaimer {
         text-align: center;
     }
 
+    .logo h1 {
+        font-size: 36px;
+    }
+
+    .logo p {
+        font-size: 11px;
+        letter-spacing: 2px;
+        white-space: nowrap;
+    }
+
+    /* Mobile Navigation */
+
     nav {
+        display: flex;
         width: 100%;
         flex-direction: row;
         flex-wrap: wrap;
         justify-content: center;
+        align-items: center;
         gap: 12px 20px;
     }
 
@@ -387,7 +476,7 @@ footer .disclaimer {
         flex-wrap: wrap;
         justify-content: center;
         align-items: center;
-        gap: 15px 25px;
+        gap: 12px 20px;
         list-style: none;
         padding: 0;
         margin: 0;
@@ -401,6 +490,7 @@ footer .disclaimer {
         display: inline-block;
         font-size: 16px;
         padding: 8px 0;
+        white-space: nowrap;
     }
 
     /* Page Banner */
@@ -465,9 +555,10 @@ footer .disclaimer {
 
 @media (max-width: 500px) {
 
+    /* Smaller Mobile Navigation */
+
+    nav,
     nav ul {
-        flex-direction: row;
-        flex-wrap: wrap;
         justify-content: center;
         gap: 10px 15px;
     }
@@ -475,6 +566,8 @@ footer .disclaimer {
     nav a {
         font-size: 14px;
     }
+
+    /* Page Banner */
 
     .page-banner {
         padding: 40px 15px;
@@ -493,6 +586,8 @@ footer .disclaimer {
         padding: 35px 15px;
     }
 
+    /* News Cards */
+
     .news-container {
         grid-template-columns: 1fr;
     }
@@ -500,6 +595,8 @@ footer .disclaimer {
     .news-card img {
         height: 220px;
     }
+
+    /* Smaller Mobile Footer */
 
     .footer-links {
         font-size: 13px;
