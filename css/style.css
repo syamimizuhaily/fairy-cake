@@ -267,67 +267,99 @@ h2 {
 .news-button:hover {
     background-color: #47092A;
 }
-
 /* =========================
-   8. FOOTER
+   8. FOOTER - DESKTOP
 ========================= */
+
 footer {
     background-color: #47092A;
     color: white;
     padding: 25px 7%;
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    gap: 25px;
 }
 
-  .footer-logo {
-   font-family: 'Playfair Display', serif;
-   font-size: 25px;
-   font-style: italic;
+/* Footer Logo */
+
+.footer-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.1;
+    color: white;
+    flex-shrink: 0;
 }
 
- .footer-logo span {
-   display: block;
-   font-family: 'DM Sans', sans-serif;
-   font-size: 9px;
-   font-style: normal;
-   letter-spacing: 2px;
+.footer-logo span {
+    display: block;
+    font-family: "DM Sans", sans-serif;
+    font-size: 9px;
+    font-style: normal;
+    letter-spacing: 2px;
+    margin-top: 5px;
 }
 
+/* Footer Right */
 
 .footer-right {
     text-align: right;
 }
 
+/* Footer Navigation */
+
 .footer-links {
-    font-size: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
     margin-bottom: 8px;
 }
 
-.footer-note {
-    font-size: 10px;
-    opacity: 0.8;
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Slash Separator */
+
+.footer-links a + a::before {
+    content: "/";
+    display: inline-block;
+    margin-right: 8px;
+    font-style: italic;
+    color: white;
 }
 
 /* =========================
-   9. HOME PAGE DISCLAIMER 
+   9. FOOTER DISCLAIMER
 ========================= */
+
 footer .disclaimer {
     display: block;
-    width: 100%;
     font-size: 12px;
-    text-align: center;
-    margin-top: 15px;
-    padding: 0 15px;
+    text-align: right;
+    margin: 5px 0 0;
+    padding: 0;
     line-height: 1.6;
     color: #FBDEEA;
 }
-
-
 /* =========================
    10. RESPONSIVE DESIGN
 ========================= */
+
 @media (max-width: 768px) {
+
+    /* Header */
 
     header {
         display: flex;
@@ -337,8 +369,16 @@ footer .disclaimer {
         text-align: center;
     }
 
+    .logo {
+        text-align: center;
+    }
+
     nav {
         width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
     }
 
     nav ul {
@@ -357,28 +397,69 @@ footer .disclaimer {
         width: auto;
     }
 
-    nav ul li a {
+    nav a {
         display: inline-block;
-        font-size: 18px;
+        font-size: 16px;
         padding: 8px 0;
     }
+
+    /* Page Banner */
 
     .page-banner h1 {
         font-size: 34px;
     }
 
+    /* News Cards */
+
     .news-container {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    /* Mobile Footer */
+
     footer {
         flex-direction: column;
-        gap: 20px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 35px 15px 25px;
+        gap: 25px;
+    }
+
+    .footer-logo {
+        font-size: 36px;
         text-align: center;
     }
 
+    .footer-logo span {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
     .footer-right {
+        width: 100%;
         text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 12px;
+        font-size: 15px;
+        margin-bottom: 0;
+    }
+
+    .footer-links a + a::before {
+        margin-right: 12px;
+        font-size: 18px;
+    }
+
+    footer .disclaimer {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 30px;
+        padding: 0;
+        line-height: 1.5;
     }
 }
 
@@ -391,8 +472,8 @@ footer .disclaimer {
         gap: 10px 15px;
     }
 
-    nav ul li a {
-        font-size: 16px;
+    nav a {
+        font-size: 14px;
     }
 
     .page-banner {
@@ -419,4 +500,13 @@ footer .disclaimer {
     .news-card img {
         height: 220px;
     }
-} 
+
+    .footer-links {
+        font-size: 13px;
+        gap: 6px 8px;
+    }
+
+    .footer-links a + a::before {
+        margin-right: 8px;
+    }
+}
