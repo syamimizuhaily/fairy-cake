@@ -70,14 +70,17 @@
 
     nav {
         display: flex;
-        gap: 30px;
+        gap: 20px;
         align-items: center;
+        justify-content: center;
+        flex-wrap: nowrap;
     }
 
     nav a {
         font-size: 14px;
         color: white;
         padding-bottom: 6px;
+        white-space: nowrap;
     }
 
     nav a:hover {
@@ -301,11 +304,15 @@ font-size: 14px;
         }
 
         nav {
-            flex-wrap: wrap;
+            flex-wrap: nowwrap;
             justify-content: center;
-            gap: 15px;
+            gap: 10px;
         }
 
+        nav a {
+            font-size: 12px;
+            white-space: nowrap:
+        }
         .page-intro h2 {
             font-size: 34px;
         }
