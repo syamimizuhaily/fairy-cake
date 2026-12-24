@@ -25,63 +25,81 @@ a {
     color: inherit;
 }
 
+
 /* =========================
-   2. HEADER / NAVIGATION
-   EXACTLY LIKE ABOUT US PAGE
+   HEADER / NAVIGATION
 ========================= */
 
 header {
     background-color: #5E0F33;
     color: white;
-    padding: 20px 7%;
+    padding: 20px 5%;
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
+    gap: 20px;
 }
 
 .logo {
     line-height: 1;
+    text-align: left;
+    flex-shrink: 0;
 }
 
 .logo h1 {
     font-family: "Playfair Display", serif;
     font-style: italic;
-    font-size: 30px;
+    font-size: 36px;
     font-weight: 400;
     color: white;
 }
 
 .logo p {
-    font-size: 9px;
-    letter-spacing: 1px;
+    font-size: 11px;
+    letter-spacing: 2px;
     margin-top: 4px;
     color: white;
+    white-space: nowrap;
 }
 
 nav {
     display: flex;
-    gap: 30px;
+    justify-content: flex-end;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 nav a {
-    font-size: 14px;
+    display: inline-block;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
     color: white;
-    padding-bottom: 6px;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
 }
 
-nav a:hover {
-    border-bottom: 2px solid #FBDEEA;
-}
-
+nav a:hover,
 nav a.active {
     border-bottom: 2px solid white;
 }
 
-nav a:focus-visible,
-button:focus-visible,
-a:focus-visible {
-    outline: 3px solid #9b4968;
+nav a:focus-visible {
+    outline: 2px solid #FBDEEA;
     outline-offset: 4px;
 }
 
@@ -333,12 +351,35 @@ footer .disclaimer {
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 20px;
+        justify-content: center;
         text-align: center;
+        padding: 20px 5%;
+        gap: 20px;
+    }
+
+    .logo {
+        text-align: center;
+        line-height: 1;
+    }
+
+    .logo h1 {
+        font-size: 36px;
+    }
+
+    .logo p {
+        font-size: 11px;
+        letter-spacing: 2px;
+        white-space: nowrap;
     }
 
     nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
         width: 100%;
+        gap: 12px 20px;
     }
 
     nav ul {
@@ -347,7 +388,7 @@ footer .disclaimer {
         flex-wrap: wrap;
         justify-content: center;
         align-items: center;
-        gap: 15px 25px;
+        gap: 12px 20px;
         list-style: none;
         padding: 0;
         margin: 0;
@@ -357,66 +398,22 @@ footer .disclaimer {
         width: auto;
     }
 
-    nav ul li a {
+    nav a {
         display: inline-block;
-        font-size: 18px;
+        font-size: 16px;
         padding: 8px 0;
-    }
-
-    .page-banner h1 {
-        font-size: 34px;
-    }
-
-    .news-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    footer {
-        flex-direction: column;
-        gap: 20px;
-        text-align: center;
-    }
-
-    .footer-right {
-        text-align: center;
+        white-space: nowrap;
     }
 }
 
 @media (max-width: 500px) {
 
+    nav,
     nav ul {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
         gap: 10px 15px;
     }
 
-    nav ul li a {
-        font-size: 16px;
-    }
-
-    .page-banner {
-        padding: 40px 15px;
-        min-height: 220px;
-    }
-
-    .page-banner h1 {
-        font-size: 30px;
-    }
-
-    .banner-subtitle {
-        font-size: 20px;
-    }
-
-    main {
-        padding: 35px 15px;
-    }
-
-    .news-container {
-        grid-template-columns: 1fr;
-    }
-
-    .news-card img {
-        height: 220px;
+    nav a {
+        font-size: 14px;
     }
 }
