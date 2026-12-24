@@ -28,6 +28,53 @@ a {
 /* =========================
    2. HEADER / NAVIGATION
 ========================= */
+header {
+        background-color: #5E0F33;
+        color: white;
+        padding: 20px 7%;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo {
+        line-height: 1;
+    }
+
+    .logo h1 {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-size: 30px;
+        font-weight: 400;
+    }
+
+    .logo p {
+        font-size: 9px;
+        letter-spacing: 1px;
+        margin-top: 4px;
+    }
+
+    nav {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 14px;
+        color: white;
+        padding-bottom: 6px;
+    }
+
+    nav a:hover {
+        border-bottom: 2px solid #FBDEEA;
+    }
+
+    nav a.active {
+        border-bottom: 2px solid white;
+    }
+
 
 
 header {
