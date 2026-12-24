@@ -476,20 +476,19 @@ footer .disclaimer {
 /* =========================
    10. RESPONSIVE DESIGN
 ========================= */
+ @media (max-width: 768px) {
 
-@media (max-width: 768px) {
+        header {
+            flex-direction: column;
+            gap: 20px;
+            text-align: center;
+        }
 
-    /* Mobile Header */
-
-    header {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 20px;
-        padding: 25px 15px;
-        text-align: center;
-    }
+        nav {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
 
     .logo {
         text-align: center;
