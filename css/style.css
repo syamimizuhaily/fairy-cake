@@ -1,3 +1,4 @@
+
 /* =========================
    1. GENERAL STYLING
 ========================= */
@@ -58,6 +59,7 @@ header {
 }
 
 .logo p {
+    font-family: "DM Sans", sans-serif;
     font-size: 11px;
     letter-spacing: 2px;
     margin-top: 6px;
@@ -68,7 +70,7 @@ header {
 
 /* Desktop Navigation */
 
-nav {
+#main-nav {
     display: flex;
     flex-direction: row;
     gap: 30px;
@@ -76,7 +78,7 @@ nav {
     justify-content: center;
 }
 
-nav a {
+#main-nav a {
     display: inline-block;
     font-size: 14px;
     color: white;
@@ -85,15 +87,15 @@ nav a {
     border-bottom: 2px solid transparent;
 }
 
-nav a:hover {
+#main-nav a:hover {
     border-bottom: 2px solid #FBDEEA;
 }
 
-nav a.active {
+#main-nav a.active {
     border-bottom: 2px solid white;
 }
 
-nav a:focus-visible {
+#main-nav a:focus-visible {
     outline: 2px solid #FBDEEA;
     outline-offset: 4px;
 }
@@ -103,7 +105,7 @@ nav a:focus-visible {
    3. FOOTER - DESKTOP
 ========================= */
 
-footer {
+.site-footer {
     background-color: #47092A;
     color: white;
     padding: 25px 7%;
@@ -178,11 +180,9 @@ footer {
 }
 
 
-/* =========================
-   4. FOOTER DISCLAIMER
-========================= */
+/* Footer Disclaimer */
 
-footer .disclaimer {
+.site-footer .disclaimer {
     display: block;
     font-size: 12px;
     text-align: right;
@@ -194,60 +194,70 @@ footer .disclaimer {
 
 
 /* =========================
-   5. MOBILE HEADER
+   4. MOBILE HEADER
 ========================= */
-=============== */
 
-    @media (max-width: 768px) {
+@media (max-width: 768px) {
 
-        header {
-            flex-direction: column;
-            gap: 25px;
-            text-align: center;
-            padding: 35px 5% 40px;
-            gap: 30px;
-        }
-        
-        .logo {
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
 
-            text-align: center;
-        }
+        padding: 35px 5% 40px;
+        gap: 30px;
+    }
 
-        .logo h1 {
+    /* Mobile Logo */
 
-            font-size: 38px;
-        }
+    .logo {
+        text-align: center;
+        flex-shrink: 0;
+    }
 
-        .logo p {
+    .logo h1 {
+        font-size: 38px;
+    }
 
-            font-size: 12px;
-            letter-spacing: 2px;
-        }
+    .logo p {
+        font-size: 12px;
+        letter-spacing: 2px;
+        margin-top: 6px;
+    }
 
-        nav {
-            display: flex;
-            flex-wrap: nowwrap;
-            justify-content: center;
-            align-items: center;
-            gap: 15px 11px;
-            width: 100%;
-        }
+    /* Mobile Navigation */
 
-        nav a {
-            font-size: 12px;
-            padding-bottom: 5px;
-            white-space: nowrap;
-        }
+    #main-nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: clamp(5px, 2vw, 15px);
+        width: 100%;
+    }
+
+    #main-nav a {
+        font-size: clamp(10px, 2.8vw, 12px);
+        padding-bottom: 5px;
+        white-space: nowrap;
+    }
+
 
     /* =========================
-       6. MOBILE FOOTER
+       5. MOBILE FOOTER
     ========================= */
 
-    footer {
+    .site-footer {
         flex-direction: column;
         justify-content: center;
         align-items: center;
         text-align: center;
+
         padding: 35px 15px 25px;
         gap: 25px;
     }
@@ -280,7 +290,7 @@ footer .disclaimer {
         font-size: 18px;
     }
 
-    footer .disclaimer {
+    .site-footer .disclaimer {
         text-align: center;
         font-size: 14px;
         margin-top: 30px;
@@ -292,7 +302,7 @@ footer .disclaimer {
 
 
 /* =========================
-   7. SMALL MOBILE FOOTER
+   6. SMALL MOBILE FOOTER
 ========================= */
 
 @media (max-width: 500px) {
@@ -308,19 +318,20 @@ footer .disclaimer {
 
 }
 
+
 /* =========================
-   8. VERY SMALL MOBILE HEADER
+   7. VERY SMALL MOBILE HEADER
 ========================= */
 
 @media (max-width: 360px) {
 
-    nav {
+    #main-nav {
         flex-wrap: wrap;
         gap: 8px 10px;
     }
 
-    nav a {
+    #main-nav a {
         font-size: 11px;
     }
 
-} 
+}
