@@ -19,7 +19,9 @@ This website is developed by the following team members:
 
 **Live Site:** [[Insert your GitHub Pages URL]
 
-**GitHub Repository:** [Insert your GitHub Repository URL]
+**GitHub Repository Webiste:** [https://github.com/syamimizuhaily/fairy-cake]
+
+**GitHub Repository Report:** [https://github.com/syamimizuhaily/Group-3-Report]
 
 ## 4. Website Pages and Features
 
