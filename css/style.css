@@ -40,6 +40,8 @@ header {
     justify-content: space-between;
 }
 
+/* Logo */
+
 .logo {
     line-height: 1;
     text-align: center;
@@ -59,20 +61,26 @@ header {
     letter-spacing: 2px;
     margin-top: 6px;
     color: white;
+    white-space: nowrap;
 }
+
+/* Desktop Navigation */
 
 nav {
     display: flex;
+    flex-direction: row;
     gap: 30px;
     align-items: center;
     justify-content: center;
 }
 
 nav a {
+    display: inline-block;
     font-size: 14px;
     color: white;
     padding-bottom: 6px;
     white-space: nowrap;
+    border-bottom: 2px solid transparent;
 }
 
 nav a:hover {
@@ -88,11 +96,9 @@ nav a:focus-visible {
     outline-offset: 4px;
 }
 
+
 /* =========================
-   MOBILE HEADER
-========================= */
-/* =========================
-   MOBILE HEADER
+   3. MOBILE HEADER
 ========================= */
 
 @media (max-width: 768px) {
@@ -118,6 +124,7 @@ nav a:focus-visible {
     .logo p {
         font-size: 12px;
         letter-spacing: 2px;
+        white-space: nowrap;
     }
 
     nav {
@@ -131,23 +138,21 @@ nav a:focus-visible {
     }
 
     nav a {
+        display: inline-block;
         font-size: clamp(10px, 2.8vw, 12px);
-        padding-bottom: 5px;
+        padding: 0 0 5px;
         white-space: nowrap;
-    }
-}
-@media (max-width: 500px) {
-    nav,
-    nav ul {
-        gap: 10px 15px;
+        color: white;
     }
 
-    nav a {
-        font-size: 14px;
+    nav a.active {
+        border-bottom: 2px solid white;
     }
 }
+
+
 /* =========================
-   3. PAGE BANNER
+   4. PAGE BANNER
 ========================= */
 
 .page-banner {
@@ -155,6 +160,7 @@ nav a:focus-visible {
     text-align: center;
     padding: 55px 20px;
     min-height: 250px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -184,8 +190,9 @@ nav a:focus-visible {
     color: #47092A;
 }
 
+
 /* =========================
-   4. MAIN CONTENT
+   5. MAIN CONTENT
 ========================= */
 
 main {
@@ -203,8 +210,9 @@ h2 {
     margin-bottom: 15px;
 }
 
+
 /* =========================
-   5. NEWS INTRODUCTION
+   6. NEWS INTRODUCTION
 ========================= */
 
 .news-intro {
@@ -225,8 +233,9 @@ h2 {
     line-height: 1.8;
 }
 
+
 /* =========================
-   6. NEWS CARDS
+   7. NEWS CARDS
 ========================= */
 
 .news-container {
@@ -291,8 +300,9 @@ h2 {
     text-decoration: underline;
 }
 
+
 /* =========================
-   7. BOTTOM PROMOTION
+   8. BOTTOM PROMOTION
 ========================= */
 
 .news-bottom {
@@ -328,14 +338,17 @@ h2 {
 .news-button:hover {
     background-color: #47092A;
 }
+
+
 /* =========================
-   8. FOOTER - DESKTOP
+   9. FOOTER - DESKTOP
 ========================= */
 
 footer {
     background-color: #47092A;
     color: white;
     padding: 25px 7%;
+
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -401,8 +414,9 @@ footer {
     color: white;
 }
 
+
 /* =========================
-   9. FOOTER DISCLAIMER
+   10. FOOTER DISCLAIMER
 ========================= */
 
 footer .disclaimer {
@@ -414,71 +428,13 @@ footer .disclaimer {
     line-height: 1.6;
     color: #FBDEEA;
 }
+
+
 /* =========================
-   10. RESPONSIVE DESIGN
+   11. RESPONSIVE DESIGN
 ========================= */
- @media (max-width: 768px) {
 
-        header {
-            flex-direction: column;
-            gap: 20px;
-            text-align: center;
-        }
-
-        nav {
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-        }
-
-    .logo {
-        text-align: center;
-    }
-
-    .logo h1 {
-        font-size: 36px;
-    }
-
-    .logo p {
-        font-size: 11px;
-        letter-spacing: 2px;
-        white-space: nowrap;
-    }
-
-    /* Mobile Navigation */
-
-    nav {
-        display: flex;
-        width: 100%;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 12px 20px;
-    }
-
-    nav ul {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 12px 20px;
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    nav ul li {
-        width: auto;
-    }
-
-    nav a {
-        display: inline-block;
-        font-size: 16px;
-        padding: 8px 0;
-        white-space: nowrap;
-    }
+@media (max-width: 768px) {
 
     /* Page Banner */
 
@@ -540,19 +496,12 @@ footer .disclaimer {
     }
 }
 
+
+/* =========================
+   12. SMALL MOBILE DESIGN
+========================= */
+
 @media (max-width: 500px) {
-
-    /* Smaller Mobile Navigation */
-
-    nav,
-    nav ul {
-        justify-content: center;
-        gap: 10px 15px;
-    }
-
-    nav a {
-        font-size: 14px;
-    }
 
     /* Page Banner */
 
