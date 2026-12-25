@@ -196,6 +196,9 @@ header {
 /* =========================
    4. MOBILE HEADER
 ========================= */
+/* =========================
+   4. MOBILE HEADER
+========================= */
 
 @media (max-width: 768px) {
 
@@ -205,7 +208,6 @@ header {
         align-items: center;
         justify-content: center;
         text-align: center;
-
         padding: 35px 5% 40px;
         gap: 30px;
     }
@@ -233,19 +235,20 @@ header {
         display: flex;
         flex-direction: row;
         flex-wrap: nowrap;
-
         justify-content: center;
         align-items: center;
-
-        gap: clamp(5px, 2vw, 15px);
+        gap: 15px 11px;
         width: 100%;
     }
 
     #main-nav a {
-        font-size: clamp(10px, 2.8vw, 12px);
+        font-size: 12px;
         padding-bottom: 5px;
         white-space: nowrap;
     }
+
+}
+
 
 
     /* =========================
@@ -304,6 +307,14 @@ header {
 /* =========================
    6. SMALL MOBILE FOOTER
 ========================= */
+@media (max-width: 500px) {
+
+    #main-nav {
+        flex-wrap: wrap;
+        gap: 10px 12px;
+    }
+
+}
 
 @media (max-width: 500px) {
 
@@ -319,19 +330,5 @@ header {
 }
 
 
-/* =========================
-   7. VERY SMALL MOBILE HEADER
-========================= */
-
-@media (max-width: 360px) {
-
-    #main-nav {
-        flex-wrap: wrap;
-        gap: 8px 10px;
-    }
-
-    #main-nav a {
-        font-size: 11px;
-    }
 
 }
