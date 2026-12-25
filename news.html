@@ -1,20 +1,23 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>News & Promotions | Fairy Cake & Pastry</title>
 
-    <!-- Shared CSS -->
-    <link rel="stylesheet" href="css/style.css">
-
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
 
-    <!-- NEWS PAGE CSS ONLY -->
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- NEWS PAGE CSS -->
     <style>
 
         /* =========================
@@ -166,6 +169,12 @@
             text-decoration: underline;
         }
 
+        .news-content a:focus-visible,
+        .news-button:focus-visible {
+            outline: 2px solid #841649;
+            outline-offset: 4px;
+        }
+
 
         /* =========================
            5. BOTTOM PROMOTION
@@ -246,6 +255,10 @@
                 padding: 35px 15px;
             }
 
+            .news-intro h2 {
+                font-size: 26px;
+            }
+
             .news-container {
                 grid-template-columns: 1fr;
             }
@@ -254,32 +267,46 @@
                 height: 220px;
             }
 
+            .news-bottom h2 {
+                font-size: 23px;
+            }
+
         }
 
     </style>
 </head>
 
+
 <body>
 
-    <!-- HEADER -->
+    <!-- =========================
+         HEADER
+    ========================= -->
+
     <header>
+
         <div class="logo">
             <h1>Fairy</h1>
             <p>CAKE &amp; PASTRY</p>
         </div>
 
-        <nav>
+        <nav id="main-nav">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="products.html">Products</a>
             <a href="news.html" class="active">News &amp; Promotions</a>
             <a href="contact.html">Contact Us</a>
         </nav>
+
     </header>
 
 
-    <!-- PAGE BANNER -->
+    <!-- =========================
+         PAGE BANNER
+    ========================= -->
+
     <section class="page-banner">
+
         <p class="banner-label">
             SOMETHING EXCITING IS HAPPENING
         </p>
@@ -289,13 +316,20 @@
         <p class="banner-subtitle">
             Discover the latest from Fairy
         </p>
+
     </section>
 
 
-    <!-- MAIN CONTENT -->
+    <!-- =========================
+         MAIN CONTENT
+    ========================= -->
+
     <main class="news-page">
 
+        <!-- NEWS INTRODUCTION -->
+
         <section class="news-intro">
+
             <h2>Latest News &amp; Promotions</h2>
 
             <p>
@@ -303,17 +337,23 @@
                 promotions and exciting activities. There is always
                 something sweet happening at Fairy Cake!
             </p>
+
         </section>
 
 
         <!-- NEWS CARDS -->
+
         <section class="news-container">
 
+            <!-- CARD 1 -->
+
             <article class="news-card">
+
                 <img src="image/cake decorating.jpg"
                      alt="Cake decorating workshop">
 
                 <div class="news-content">
+
                     <p class="news-date">UPCOMING ACTIVITY</p>
 
                     <h3>Cake Decorating Workshop</h3>
@@ -324,15 +364,21 @@
                     </p>
 
                     <a href="contact.html">Enquire Now →</a>
+
                 </div>
+
             </article>
 
 
+            <!-- CARD 2 -->
+
             <article class="news-card">
+
                 <img src="image/new cake.jpg"
-                     alt="New bakery products">
+                     alt="New bakery cake creations">
 
                 <div class="news-content">
+
                     <p class="news-date">PRODUCT ANNOUNCEMENT</p>
 
                     <h3>Discover Our New Creations</h3>
@@ -343,15 +389,21 @@
                     </p>
 
                     <a href="products.html">View Products →</a>
+
                 </div>
+
             </article>
 
 
+            <!-- CARD 3 -->
+
             <article class="news-card">
+
                 <img src="image/news 3.jpg"
-                     alt="Special cake promotion">
+                     alt="Special celebration cake promotion">
 
                 <div class="news-content">
+
                     <p class="news-date">SPECIAL ANNOUNCEMENT</p>
 
                     <h3>Special Celebration Treats</h3>
@@ -362,14 +414,18 @@
                     </p>
 
                     <a href="contact.html">Contact Us →</a>
+
                 </div>
+
             </article>
 
         </section>
 
 
-        <!-- BOTTOM BANNER -->
+        <!-- BOTTOM PROMOTION -->
+
         <section class="news-bottom">
+
             <h2>Something Sweet Is Waiting for You</h2>
 
             <p>
@@ -379,12 +435,16 @@
             <a href="products.html" class="news-button">
                 Explore Our Products
             </a>
+
         </section>
 
     </main>
 
 
-    <!-- FOOTER -->
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
     <footer class="site-footer">
 
         <div class="footer-logo">
