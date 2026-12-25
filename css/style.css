@@ -25,86 +25,39 @@ a {
     color: inherit;
 }
 
+
 /* =========================
    2. HEADER / NAVIGATION
 ========================= */
-header {
-        background-color: #5E0F33;
-        color: white;
-        padding: 20px 7%;
-
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-
-    .logo {
-        line-height: 1;
-    }
-
-    .logo h1 {
-        font-family: "Playfair Display", serif;
-        font-style: italic;
-        font-size: 30px;
-        font-weight: 400;
-    }
-
-    .logo p {
-        font-size: 9px;
-        letter-spacing: 1px;
-        margin-top: 4px;
-    }
-
-    nav {
-        display: flex;
-        gap: 30px;
-        align-items: center;
-    }
-
-    nav a {
-        font-size: 14px;
-        color: white;
-        padding-bottom: 6px;
-    }
-
-    nav a:hover {
-        border-bottom: 2px solid #FBDEEA;
-    }
-
-    nav a.active {
-        border-bottom: 2px solid white;
-    }
-
-
 
 header {
     background-color: #5E0F33;
     color: white;
     padding: 20px 7%;
+
     display: flex;
-    flex-direction: row;
     align-items: center;
     justify-content: space-between;
 }
 
 .logo {
     line-height: 1;
-    text-align: left;
+    text-align: center;
     flex-shrink: 0;
 }
 
 .logo h1 {
     font-family: "Playfair Display", serif;
     font-style: italic;
-    font-size: 30px;
+    font-size: 46px;
     font-weight: 400;
     color: white;
 }
 
 .logo p {
-    font-size: 9px;
-    letter-spacing: 1px;
-    margin-top: 4px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 6px;
     color: white;
 }
 
@@ -112,14 +65,14 @@ nav {
     display: flex;
     gap: 30px;
     align-items: center;
+    justify-content: center;
 }
 
 nav a {
-    display: inline-block;
     font-size: 14px;
     color: white;
     padding-bottom: 6px;
-    border-bottom: 2px solid transparent;
+    white-space: nowrap;
 }
 
 nav a:hover {
@@ -130,25 +83,28 @@ nav a.active {
     border-bottom: 2px solid white;
 }
 
-nav a:focus-visible,
-button:focus-visible,
-a:focus-visible {
-    outline: 3px solid #9b4968;
+nav a:focus-visible {
+    outline: 2px solid #FBDEEA;
     outline-offset: 4px;
 }
 
 /* =========================
    MOBILE HEADER
 ========================= */
+/* =========================
+   MOBILE HEADER
+========================= */
+
 @media (max-width: 768px) {
 
     header {
+        display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
+        gap: 30px;
         text-align: center;
-        padding: 25px 15px;
-        gap: 20px;
+        padding: 35px 5% 40px;
     }
 
     .logo {
@@ -156,45 +112,31 @@ a:focus-visible {
     }
 
     .logo h1 {
-        font-size: 36px;
+        font-size: 38px;
     }
 
     .logo p {
-        font-size: 11px;
+        font-size: 12px;
         letter-spacing: 2px;
     }
 
     nav {
-        width: 100%;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 12px 20px;
-    }
-
-    nav ul {
         display: flex;
         flex-direction: row;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
         justify-content: center;
         align-items: center;
-        gap: 12px 20px;
-        list-style: none;
-        padding: 0;
-        margin: 0;
+        gap: clamp(5px, 2vw, 15px);
+        width: 100%;
     }
 
     nav a {
-        font-size: 16px;
-        padding: 8px 0;
+        font-size: clamp(10px, 2.8vw, 12px);
+        padding-bottom: 5px;
         white-space: nowrap;
     }
 }
-
-
 @media (max-width: 500px) {
-
     nav,
     nav ul {
         gap: 10px 15px;
@@ -204,7 +146,6 @@ a:focus-visible {
         font-size: 14px;
     }
 }
-
 /* =========================
    3. PAGE BANNER
 ========================= */
