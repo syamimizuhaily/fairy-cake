@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Fairy Cake & Pastry</title>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
 
     <!-- SOCIAL MEDIA ICONS -->
@@ -26,7 +27,7 @@
         /* NAVIGATION BAR */
         header {
             background-color: #5E0F33;
-            padding: 20px 7%;
+            padding: 22px 7%;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -36,22 +37,26 @@
         .logo {
             color: #FFFFFF;
             font-family: 'Playfair Display', serif;
-            font-size: 28px;
+            font-size: 44px;
             font-style: italic;
+            font-weight: 400;
             line-height: 1.1;
         }
 
         .logo span {
             display: block;
             font-family: 'DM Sans', sans-serif;
-            font-size: 10px;
+            font-size: 11px;
             font-style: normal;
+            font-weight: 400;
             letter-spacing: 2px;
+            margin-top: 4px;
         }
 
         nav {
             display: flex;
-            gap: 25px;
+            align-items: center;
+            gap: 30px;
             flex-wrap: wrap;
         }
 
@@ -59,13 +64,15 @@
             color: #FFFFFF;
             text-decoration: none;
             font-size: 14px;
+            font-weight: 500;
+            padding-bottom: 10px;
+            border-bottom: 2px solid transparent;
             transition: 0.3s;
         }
 
         nav a:hover,
         nav a.active {
             border-bottom: 2px solid #FFFFFF;
-            padding-bottom: 6px;
         }
 
         /* PAGE TITLE */
@@ -296,41 +303,48 @@
         footer {
             background-color: #47092A;
             color: #FFFFFF;
-            padding: 28px 5%;
+            padding: 32px 5% 28px;
             display: flex;
-            justify-content: space-between;
+            flex-direction: column;
             align-items: center;
-            flex-wrap: wrap;
-            gap: 25px;
+            justify-content: center;
+            text-align: center;
+            gap: 28px;
         }
 
         .footer-logo {
             color: #FFFFFF;
             font-family: 'Playfair Display', serif;
-            font-size: 28px;
+            font-size: 36px;
             font-style: italic;
-            flex-shrink: 0;
+            font-weight: 400;
+            line-height: 1.1;
         }
 
         .footer-logo span {
             display: block;
             font-family: 'DM Sans', sans-serif;
-            font-size: 10px;
+            font-size: 11px;
             font-style: normal;
-            letter-spacing: 2px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin-top: 5px;
         }
 
         .footer-right {
-            flex: 1;
-            min-width: 0;
-            text-align: right;
+            width: 100%;
+            text-align: center;
+        }
+
+        .footer-links {
+            line-height: 1.8;
         }
 
         .footer-links a {
             color: #FFFFFF;
             text-decoration: none;
             font-size: 14px;
-            margin: 0 5px;
+            margin: 0 7px;
         }
 
         .footer-links a:hover {
@@ -339,9 +353,9 @@
 
         footer .footer-note {
             color: #E9C9D9;
-            font-size: 12px;
+            font-size: 13px;
             line-height: 1.6;
-            margin-top: 12px;
+            margin-top: 28px;
         }
 
         /* MOBILE RESPONSIVE */
@@ -615,7 +629,9 @@
             </div>
 
             <p class="footer-note">
-                Disclaimer: This website is developed for educational purposes only as part of an academic project (IMD318). It is not an official website of Fairy Cake &amp; Pastry.
+                Disclaimer: This website is developed for educational
+                purposes only as part of an academic project (IMD318).
+                It is not an official website of Fairy Cake &amp; Pastry.
             </p>
 
         </div>
