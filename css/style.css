@@ -141,40 +141,57 @@ a:focus-visible {
    MOBILE HEADER
 ========================= */
 @media (max-width: 768px) {
+
     header {
-        display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 15px;
+        justify-content: center;
+        text-align: center;
+        padding: 25px 15px;
+        gap: 20px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 36px;
+    }
+
+    .logo p {
+        font-size: 11px;
+        letter-spacing: 2px;
     }
 
     nav {
         width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px 20px;
     }
 
     nav ul {
         display: flex;
         flex-direction: row;
-        flex-wrap: nowrap;
+        flex-wrap: wrap;
         justify-content: center;
         align-items: center;
-        gap: 12px;
+        gap: 12px 20px;
         list-style: none;
         padding: 0;
         margin: 0;
     }
 
-    nav ul li {
-        width: auto;
-        flex-shrink: 0;
-    }
-
-    nav ul li a {
-        font-size: 12px;
+    nav a {
+        font-size: 16px;
+        padding: 8px 0;
         white-space: nowrap;
-        padding: 5px 0;
     }
 }
+
 
 @media (max-width: 500px) {
 
