@@ -1,62 +1,310 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>News & Promotions | Fairy Cake & Pastry</title>
+
+    <!-- Shared CSS -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
-    </head>
+
+    <!-- NEWS PAGE CSS ONLY -->
+    <style>
+
+        /* =========================
+           1. PAGE BANNER
+        ========================= */
+
+        .page-banner {
+            background-color: #FBDEEA;
+            text-align: center;
+            padding: 55px 20px;
+            min-height: 250px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .banner-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            color: #47092A;
+        }
+
+        .page-banner h1 {
+            font-family: "DM Sans", sans-serif;
+            font-size: 42px;
+            font-weight: 600;
+            color: #47092A;
+            margin-bottom: 5px;
+        }
+
+        .banner-subtitle {
+            font-family: "Playfair Display", serif;
+            font-style: italic;
+            font-size: 22px;
+            color: #47092A;
+        }
+
+
+        /* =========================
+           2. NEWS MAIN CONTENT
+        ========================= */
+
+        .news-page {
+            min-height: 70vh;
+            padding: 45px 7%;
+        }
+
+        .news-page section {
+            margin-bottom: 35px;
+        }
+
+        .news-page h2 {
+            font-family: "DM Sans", sans-serif;
+            color: #47092A;
+            margin-bottom: 15px;
+        }
+
+
+        /* =========================
+           3. NEWS INTRODUCTION
+        ========================= */
+
+        .news-intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 40px;
+        }
+
+        .news-intro h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #47092A;
+        }
+
+        .news-intro p {
+            font-size: 14px;
+            color: #4d3b43;
+            line-height: 1.8;
+        }
+
+
+        /* =========================
+           4. NEWS CARDS
+        ========================= */
+
+        .news-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 55px;
+        }
+
+        .news-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .news-content {
+            padding: 22px;
+        }
+
+        .news-date {
+            color: #841649;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .news-content h3 {
+            font-family: "DM Sans", sans-serif;
+            color: #47092A;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .news-content p:not(.news-date) {
+            color: #4d3b43;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .news-content a {
+            color: #841649;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .news-content a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* =========================
+           5. BOTTOM PROMOTION
+        ========================= */
+
+        .news-bottom {
+            background-color: #FBDEEA;
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 10px;
+        }
+
+        .news-bottom h2 {
+            color: #47092A;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .news-bottom p {
+            color: #4d3b43;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .news-button {
+            display: inline-block;
+            background-color: #841649;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .news-button:hover {
+            background-color: #47092A;
+        }
+
+
+        /* =========================
+           6. TABLET RESPONSIVE
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            .page-banner h1 {
+                font-size: 34px;
+            }
+
+            .news-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        /* =========================
+           7. SMALL MOBILE RESPONSIVE
+        ========================= */
+
+        @media (max-width: 500px) {
+
+            .page-banner {
+                padding: 40px 15px;
+                min-height: 220px;
+            }
+
+            .page-banner h1 {
+                font-size: 30px;
+            }
+
+            .banner-subtitle {
+                font-size: 20px;
+            }
+
+            .news-page {
+                padding: 35px 15px;
+            }
+
+            .news-container {
+                grid-template-columns: 1fr;
+            }
+
+            .news-card img {
+                height: 220px;
+            }
+
+        }
+
+    </style>
+</head>
 
 <body>
 
-
     <!-- HEADER -->
-<header>
+    <header>
+        <div class="logo">
+            <h1>Fairy</h1>
+            <p>CAKE &amp; PASTRY</p>
+        </div>
 
-    <div class="logo">
-        <h1>Fairy</h1>
-        <p>CAKE &amp; PASTRY</p>
-    </div>
-
-    <nav>
-        <a href="index.html">Home</a>
-
-        <a href="about.html">About Us</a>
-
-        <a href="products.html">Products</a>
-
-        <a href="news.html" class="active">
-            News &amp; Promotions
-        </a>
-
-        <a href="contact.html">Contact Us</a>
-    </nav>
-
-</header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="news.html" class="active">News &amp; Promotions</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
 
 
     <!-- PAGE BANNER -->
     <section class="page-banner">
-        <p class="banner-label">SOMETHING EXCITING IS HAPPENING</p>
-        <h1>News & Promotions</h1>
-        <p class="banner-subtitle">Discover the latest from Fairy</p>
+        <p class="banner-label">
+            SOMETHING EXCITING IS HAPPENING
+        </p>
+
+        <h1>News &amp; Promotions</h1>
+
+        <p class="banner-subtitle">
+            Discover the latest from Fairy
+        </p>
     </section>
+
 
     <!-- MAIN CONTENT -->
     <main class="news-page">
 
         <section class="news-intro">
-            <h2>Latest News & Promotions</h2>
+            <h2>Latest News &amp; Promotions</h2>
+
             <p>
                 Stay updated with our latest announcements, special
                 promotions and exciting activities. There is always
                 something sweet happening at Fairy Cake!
             </p>
         </section>
+
 
         <!-- NEWS CARDS -->
         <section class="news-container">
@@ -79,6 +327,7 @@
                 </div>
             </article>
 
+
             <article class="news-card">
                 <img src="image/new cake.jpg"
                      alt="New bakery products">
@@ -96,6 +345,7 @@
                     <a href="products.html">View Products →</a>
                 </div>
             </article>
+
 
             <article class="news-card">
                 <img src="image/news 3.jpg"
@@ -117,10 +367,15 @@
 
         </section>
 
+
         <!-- BOTTOM BANNER -->
         <section class="news-bottom">
             <h2>Something Sweet Is Waiting for You</h2>
-            <p>Explore our delicious creations for every special occasion.</p>
+
+            <p>
+                Explore our delicious creations for every special occasion.
+            </p>
+
             <a href="products.html" class="news-button">
                 Explore Our Products
             </a>
@@ -128,31 +383,34 @@
 
     </main>
 
+
     <!-- FOOTER -->
+    <footer class="site-footer">
 
-<footer class="site-footer">
-
-    <div class="footer-logo">
-        Fairy
-        <span>CAKE & PASTRY</span>
-    </div>
-
-    <div class="footer-right">
-
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="products.html">Products</a>
-            <a href="news.html">News</a>
-            <a href="contact.html">Contact</a>
+        <div class="footer-logo">
+            Fairy
+            <span>CAKE &amp; PASTRY</span>
         </div>
 
-        <p class="disclaimer">
-            Disclaimer: This website is developed for educational
-            purposes only as part of an academic project (IMD318).
-            It is not an official website of Fairy Cake & Pastry.
-        </p>
+        <div class="footer-right">
 
-    </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="news.html">News</a>
+                <a href="contact.html">Contact</a>
+            </div>
 
-</footer>
+            <p class="disclaimer">
+                Disclaimer: This website is developed for educational
+                purposes only as part of an academic project (IMD318).
+                It is not an official website of Fairy Cake &amp; Pastry.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
