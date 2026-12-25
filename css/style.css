@@ -40,6 +40,7 @@ header {
     justify-content: space-between;
 }
 
+
 /* Fairy Logo */
 
 .logo {
@@ -63,6 +64,7 @@ header {
     color: white;
     white-space: nowrap;
 }
+
 
 /* Desktop Navigation */
 
@@ -113,6 +115,7 @@ footer {
     gap: 25px;
 }
 
+
 /* Footer Logo */
 
 .footer-logo {
@@ -134,11 +137,13 @@ footer {
     margin-top: 5px;
 }
 
+
 /* Footer Right */
 
 .footer-right {
     text-align: right;
 }
+
 
 /* Footer Navigation */
 
@@ -160,6 +165,7 @@ footer {
 .footer-links a:hover {
     text-decoration: underline;
 }
+
 
 /* Slash Separator */
 
@@ -288,6 +294,7 @@ footer .disclaimer {
         padding: 0;
         line-height: 1.5;
     }
+
 }
 
 
@@ -305,6 +312,7 @@ footer .disclaimer {
     .footer-links a + a::before {
         margin-right: 8px;
     }
+
 }
 
 
@@ -322,4 +330,5 @@ footer .disclaimer {
     nav a {
         font-size: 11px;
     }
+
 }
