@@ -1,34 +1,117 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title>News & Promotions | Fairy Cake & Pastry</title>
+    <title>News &amp; Promotions | Fairy Cake &amp; Pastry</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
 
     <!-- Shared CSS -->
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- NEWS PAGE CSS -->
     <style>
 
         /* =========================
-           1. PAGE BANNER
+           GENERAL
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            background-color: #FAF0F5;
+            color: #47092A;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+        /* =========================
+           HEADER AND NAVIGATION
+        ========================= */
+
+        header {
+            background-color: #5E0F33;
+            color: white;
+            padding: 20px 7%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            line-height: 1;
+            text-align: center;
+        }
+
+        .logo h1 {
+            font-family: "Playfair Display", serif;
+            font-style: italic;
+            font-size: 46px;
+            font-weight: 400;
+        }
+
+        .logo p {
+            font-size: 11px;
+            letter-spacing: 2px;
+            margin-top: 6px;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        nav a {
+            font-size: 14px;
+            color: white;
+            padding-bottom: 6px;
+            white-space: nowrap;
+        }
+
+        nav a:hover {
+            border-bottom: 2px solid #FBDEEA;
+        }
+
+        nav a.active {
+            border-bottom: 2px solid white;
+        }
+
+        nav a:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 4px;
+        }
+
+
+        /* =========================
+           PAGE BANNER
+           SAME AS ABOUT US
         ========================= */
 
         .page-banner {
             background-color: #FBDEEA;
             text-align: center;
             padding: 55px 20px;
- 
         }
 
         .banner-label {
@@ -52,12 +135,12 @@
             font-style: italic;
             font-size: 22px;
             color: #47092A;
-            margin: 0px;
+            margin: 0;
         }
 
 
         /* =========================
-           2. NEWS MAIN CONTENT
+           NEWS MAIN CONTENT
         ========================= */
 
         .news-page {
@@ -77,7 +160,7 @@
 
 
         /* =========================
-           3. NEWS INTRODUCTION
+           NEWS INTRODUCTION
         ========================= */
 
         .news-intro {
@@ -94,18 +177,18 @@
 
         .news-intro p {
             font-size: 14px;
-            color: #4d3b43;
+            color: #4D3B43;
             line-height: 1.8;
         }
 
 
         /* =========================
-           4. NEWS CARDS
+           NEWS CARDS
         ========================= */
 
         .news-container {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 25px;
             margin-bottom: 55px;
         }
@@ -123,6 +206,7 @@
         }
 
         .news-card img {
+            display: block;
             width: 100%;
             height: 240px;
             object-fit: cover;
@@ -149,7 +233,7 @@
         }
 
         .news-content p:not(.news-date) {
-            color: #4d3b43;
+            color: #4D3B43;
             font-size: 14px;
             line-height: 1.7;
             margin-bottom: 18px;
@@ -173,7 +257,7 @@
 
 
         /* =========================
-           5. BOTTOM PROMOTION
+           BOTTOM PROMOTION
         ========================= */
 
         .news-bottom {
@@ -190,7 +274,7 @@
         }
 
         .news-bottom p {
-            color: #4d3b43;
+            color: #4D3B43;
             font-size: 14px;
             margin-bottom: 20px;
         }
@@ -211,69 +295,220 @@
         }
 
 
-      /* =========================
-   MOBILE HEADER - SAME AS ABOUT
-========================= */
+        /* =========================
+           FOOTER
+        ========================= */
 
-@media (max-width: 768px) {
+        footer {
+            background-color: #47092A;
+            color: white;
+            padding: 25px 7%;
 
-    header {
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 30px;
-        text-align: center;
-        padding: 35px 5% 40px;
-    }
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
 
-    .logo {
-        text-align: center;
-    }
+        .footer-logo {
+            font-family: "Playfair Display", serif;
+            font-size: 30px;
+            font-style: italic;
+            font-weight: 400;
+            line-height: 1.1;
+            color: white;
+            flex-shrink: 0;
+        }
 
-    .logo h1 {
-        font-size: 38px;
-    }
+        .footer-logo span {
+            display: block;
+            font-family: "DM Sans", sans-serif;
+            font-size: 9px;
+            font-style: normal;
+            letter-spacing: 2px;
+            margin-top: 5px;
+        }
 
-    .logo p {
-        font-size: 12px;
-        letter-spacing: 2px;
-        margin-top: 6px;
-    }
+        .footer-right {
+            text-align: right;
+        }
 
-    nav {
-        display: flex;
-        flex-wrap: nowrap;
-        justify-content: center;
-        align-items: center;
-        gap: 15px 11px;
-        width: 100%;
-    }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
 
-    nav a {
-        font-size: 12px;
-        padding-bottom: 5px;
-        white-space: nowrap;
-    }
-}
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-links a + a::before {
+            content: "/";
+            display: inline-block;
+            margin-right: 8px;
+            font-style: italic;
+            color: white;
+        }
+
+        footer .disclaimer {
+            display: block;
+            color: #FBDEEA;
+            font-size: 12px;
+            text-align: center;
+            margin-top: 15px;
+            line-height: 1.6;
+        }
+
 
         /* =========================
-           7. SMALL MOBILE RESPONSIVE
+           TABLET AND MOBILE
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            /* Mobile header */
+
+            header {
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 30px;
+                text-align: center;
+                padding: 35px 5% 40px;
+            }
+
+            .logo {
+                text-align: center;
+            }
+
+            .logo h1 {
+                font-size: 38px;
+            }
+
+            .logo p {
+                font-size: 12px;
+                letter-spacing: 2px;
+                margin-top: 6px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 15px 11px;
+                width: 100%;
+            }
+
+            nav a {
+                font-size: 12px;
+                padding-bottom: 5px;
+                white-space: nowrap;
+            }
+
+
+            /* Mobile banner - same as About Us */
+
+            .page-banner {
+                padding: 55px 20px;
+            }
+
+            .page-banner h1 {
+                font-size: 34px;
+            }
+
+            .banner-label {
+                font-size: 12px;
+            }
+
+            .banner-subtitle {
+                font-size: 22px;
+            }
+
+
+            /* Mobile news content */
+
+            .news-page {
+                padding: 40px 7%;
+            }
+
+            .news-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 20px;
+            }
+
+            .news-card img {
+                height: 220px;
+            }
+
+
+            /* Mobile footer */
+
+            footer {
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                padding: 35px 15px 25px;
+                gap: 25px;
+            }
+
+            .footer-logo {
+                font-size: 36px;
+                text-align: center;
+            }
+
+            .footer-logo span {
+                font-size: 11px;
+                letter-spacing: 3px;
+            }
+
+            .footer-right {
+                width: 100%;
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 8px 12px;
+                font-size: 15px;
+                margin-bottom: 0;
+            }
+
+            .footer-links a + a::before {
+                margin-right: 12px;
+                font-size: 18px;
+            }
+
+            footer .disclaimer {
+                text-align: center;
+                font-size: 14px;
+                margin-top: 30px;
+                padding: 0;
+                line-height: 1.5;
+            }
+        }
+
+
+        /* =========================
+           SMALL MOBILE
         ========================= */
 
         @media (max-width: 500px) {
 
-            .page-banner {
-                padding: 40px 15px;
-                min-height: 220px;
-            }
-
-            .page-banner h1 {
-                font-size: 30px;
-            }
-
-            .banner-subtitle {
-                font-size: 20px;
-            }
+            /* Banner size remains unchanged */
 
             .news-page {
                 padding: 35px 15px;
@@ -295,11 +530,18 @@
                 font-size: 23px;
             }
 
+            .footer-links {
+                font-size: 13px;
+                gap: 6px 8px;
+            }
+
+            .footer-links a + a::before {
+                margin-right: 8px;
+            }
         }
 
     </style>
 </head>
-
 
 <body>
 
@@ -314,12 +556,22 @@
             <p>CAKE &amp; PASTRY</p>
         </div>
 
-        <nav id="main-nav">
+        <nav id="main-nav" aria-label="Main navigation">
+
             <a href="index.html">Home</a>
+
             <a href="about.html">About Us</a>
+
             <a href="products.html">Products</a>
-            <a href="news.html" class="active">News &amp; Promotions</a>
+
+            <a href="news.html"
+               class="active"
+               aria-current="page">
+                News &amp; Promotions
+            </a>
+
             <a href="contact.html">Contact Us</a>
+
         </nav>
 
     </header>
@@ -367,7 +619,8 @@
 
         <!-- NEWS CARDS -->
 
-        <section class="news-container">
+        <section class="news-container"
+                 aria-label="Latest news and promotions">
 
             <!-- CARD 1 -->
 
@@ -378,7 +631,9 @@
 
                 <div class="news-content">
 
-                    <p class="news-date">UPCOMING ACTIVITY</p>
+                    <p class="news-date">
+                        UPCOMING ACTIVITY
+                    </p>
 
                     <h3>Cake Decorating Workshop</h3>
 
@@ -403,7 +658,9 @@
 
                 <div class="news-content">
 
-                    <p class="news-date">PRODUCT ANNOUNCEMENT</p>
+                    <p class="news-date">
+                        PRODUCT ANNOUNCEMENT
+                    </p>
 
                     <h3>Discover Our New Creations</h3>
 
@@ -428,7 +685,9 @@
 
                 <div class="news-content">
 
-                    <p class="news-date">SPECIAL ANNOUNCEMENT</p>
+                    <p class="news-date">
+                        SPECIAL ANNOUNCEMENT
+                    </p>
 
                     <h3>Special Celebration Treats</h3>
 
@@ -479,11 +738,17 @@
         <div class="footer-right">
 
             <div class="footer-links">
+
                 <a href="index.html">Home</a>
+
                 <a href="about.html">About Us</a>
+
                 <a href="products.html">Products</a>
+
                 <a href="news.html">News</a>
+
                 <a href="contact.html">Contact</a>
+
             </div>
 
             <p class="disclaimer">
