@@ -1,24 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Our Products | Fairy Cake &amp; Pastry</title>
 
-    <!-- ORIGINAL IMAGE SIZE VERSION -->
+    <!-- PRODUCTS UPDATE 26 DEC 2026 -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
 
+    <!-- SHARED GROUP CSS -->
+
     <link rel="stylesheet" href="css/style.css">
 
     <style>
 
-        /* GENERAL PAGE */
+        /* GENERAL PRODUCTS PAGE */
 
         #fairy-products {
             margin: 0;
@@ -42,41 +43,41 @@
             display: none !important;
         }
 
-        /* PRODUCTS BANNER */
 
-        .products-banner {
+        /* STANDARDIZED BANNER - ABOUT US */
+
+        #fairy-products .products-banner {
             background: #FBDEEA;
             text-align: center;
             padding: 55px 20px;
         }
 
-        .banner-label {
+        #fairy-products .banner-label {
             font-size: 12px;
             font-weight: 700;
-            color: #5E0F33;
             letter-spacing: 1px;
-            margin-bottom: 10px;
+            margin: 0 0 10px;
         }
 
-        .products-banner h1 {
+        #fairy-products .products-banner h1 {
             font-size: 42px;
             font-weight: 600;
-            color: #47092A;
-            margin-bottom: 5px;
+            line-height: 1.6;
+            margin: 0 0 5px;
         }
 
-        .banner-subtitle {
+        #fairy-products .banner-subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
             font-size: 22px;
-            color: #47092A;
             margin: 0;
         }
+
 
         /* PRODUCTS CATALOGUE */
 
         .products-catalogue {
-            background: #FFFFFF;
+            background: #FFF;
             padding: 30px 5% 45px;
         }
 
@@ -84,6 +85,7 @@
             max-width: 1200px;
             margin: 0 auto;
         }
+
 
         /* CATEGORY FILTER BUTTONS */
 
@@ -108,9 +110,7 @@
             border: none;
             border-radius: 30px;
             padding: 12px 35px;
-            font-family: 'DM Sans', sans-serif;
-            font-size: 15px;
-            font-weight: 600;
+            font: 600 15px 'DM Sans', sans-serif;
             cursor: pointer;
         }
 
@@ -120,7 +120,7 @@
 
         .filter-btn.active {
             background: #5E0F33;
-            color: #FFFFFF;
+            color: #FFF;
         }
 
         #showing {
@@ -128,6 +128,7 @@
             color: #76666E;
             margin: 0;
         }
+
 
         /* PRODUCT GRID */
 
@@ -141,16 +142,16 @@
         .product-item {
             min-width: 0;
             height: auto;
-            background: #FFFFFF;
             overflow: visible;
         }
 
-        /* ===================================
-           ORIGINAL PRODUCT IMAGE SIZE
+
+        /* ==================================
+           ORIGINAL PRODUCT IMAGE DIMENSIONS
+           NO FIXED SIZE
            NO FIXED RATIO
-           NO FIXED HEIGHT
            NO CROPPING
-        =================================== */
+        ================================== */
 
         #fairy-products .product-item img.original-photo {
             display: block !important;
@@ -166,6 +167,7 @@
             min-height: 0 !important;
 
             aspect-ratio: auto !important;
+
             object-fit: contain !important;
             object-position: center !important;
 
@@ -181,29 +183,25 @@
             box-shadow: none !important;
         }
 
-        #fairy-products .product-item img.original-photo:hover {
-            transform: none !important;
-        }
 
         /* PRODUCT NAME */
 
         .product-item h2 {
-            font-family: 'DM Sans', sans-serif;
             font-size: 23px;
             font-weight: 600;
-            color: #47092A;
             line-height: 1.3;
             margin: 14px 0 6px;
         }
+
 
         /* PRODUCT DESCRIPTION */
 
         .product-description {
             font-size: 15px;
             color: #76666E;
-            line-height: 1.6;
             margin: 0 0 10px;
         }
+
 
         /* PRODUCT PRICE */
 
@@ -223,9 +221,9 @@
         .price-note {
             font-size: 12px;
             color: #76666E;
-            line-height: 1.6;
             margin: 30px 0 0;
         }
+
 
         /* EXPLORE MORE CATEGORIES */
 
@@ -247,7 +245,6 @@
         .products-explore h2 {
             font-size: 28px;
             font-weight: 600;
-            color: #47092A;
             margin: 0 0 5px;
         }
 
@@ -259,33 +256,31 @@
             margin: 0;
         }
 
+
         /* PRODUCT BUTTONS */
 
         .products-button {
             display: inline-block;
             background: #5E0F33;
-            color: #FFFFFF;
-            border: none;
+            color: #FFF;
             border-radius: 30px;
             padding: 13px 28px;
-            font-family: 'DM Sans', sans-serif;
-            font-size: 15px;
-            font-weight: 500;
+            font: 500 15px 'DM Sans', sans-serif;
             text-align: center;
             text-decoration: none;
-            cursor: pointer;
         }
 
         .products-button:hover {
             background: #841649;
-            color: #FFFFFF;
+            color: #FFF;
         }
+
 
         /* ENQUIRY SECTION */
 
         .products-enquiry {
             background: #5E0F33;
-            color: #FFFFFF;
+            color: #FFF;
             text-align: center;
             padding: 25px 20px;
         }
@@ -295,12 +290,11 @@
             font-size: clamp(25px, 3vw, 34px);
             font-style: italic;
             font-weight: 400;
-            color: #FFFFFF;
             margin: 0 0 15px;
         }
 
         .products-enquiry .products-button {
-            background: #FFFFFF;
+            background: #FFF;
             color: #47092A;
             min-width: 220px;
         }
@@ -308,6 +302,7 @@
         .products-enquiry .products-button:hover {
             background: #FBDEEA;
         }
+
 
         /* KEYBOARD ACCESSIBILITY */
 
@@ -318,12 +313,20 @@
         }
 
         .products-enquiry .products-button:focus-visible {
-            outline-color: #FFFFFF;
+            outline-color: #FFF;
         }
 
-        /* TABLET RESPONSIVE DESIGN */
+
+        /* ==================================
+           MOBILE BANNER STANDARDIZATION
+           FOLLOW ABOUT US PAGE
+        ================================== */
 
         @media (max-width: 768px) {
+
+            #fairy-products .products-banner h1 {
+                font-size: 34px;
+            }
 
             .products-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -348,7 +351,8 @@
 
         }
 
-        /* MOBILE RESPONSIVE DESIGN */
+
+        /* SMALL MOBILE RESPONSIVE DESIGN */
 
         @media (max-width: 500px) {
 
@@ -366,10 +370,6 @@
             .filter-btn {
                 padding: 10px 16px;
                 font-size: 13px;
-            }
-
-            .banner-label {
-                font-size: 11px;
             }
 
             .explore-inner {
@@ -390,6 +390,7 @@
 
     </style>
 
+
     <!-- IMAGE FILE FORMAT SUPPORT -->
 
     <script>
@@ -401,20 +402,26 @@
                 'JPEG', 'JFIF', 'png', 'PNG'
             ];
 
-            const attempt = Number(img.dataset.attempt || 0);
+            const attempt =
+                Number(img.dataset.attempt || 0);
 
-            if (attempt < extensions.length) {
-
-                img.dataset.attempt = attempt + 1;
-
-                img.src = img.getAttribute('src')
-                    .replace(/\.[^.]+$/, '.' + extensions[attempt]);
-
-            } else {
+            if (attempt >= extensions.length) {
 
                 img.onerror = null;
+                return;
 
             }
+
+            img.dataset.attempt = attempt + 1;
+
+            const url = new URL(img.src);
+
+            url.pathname = url.pathname.replace(
+                /\.[^.\/]+$/,
+                '.' + extensions[attempt]
+            );
+
+            img.src = url.href;
 
         }
 
@@ -422,23 +429,33 @@
 
 </head>
 
+
 <body>
 
-    <!-- HEADER -->
+    <!-- STANDARDIZED HEADER -->
 
     <header>
 
         <div class="logo">
+
             <h1>Fairy</h1>
+
             <p>CAKE &amp; PASTRY</p>
+
         </div>
 
         <nav id="main-nav" aria-label="Main navigation">
 
             <a href="index.html">Home</a>
+
             <a href="about.html">About Us</a>
-            <a href="products.html" class="active" aria-current="page">Products</a>
+
+            <a href="products.html"
+               class="active"
+               aria-current="page">Products</a>
+
             <a href="news.html">News &amp; Promotions</a>
+
             <a href="contact.html">Contact Us</a>
 
         </nav>
@@ -448,7 +465,8 @@
 
     <main id="fairy-products" class="products-page">
 
-        <!-- PRODUCTS BANNER -->
+
+        <!-- STANDARDIZED PRODUCTS BANNER -->
 
         <section class="products-banner">
 
@@ -473,7 +491,8 @@
 
             <div class="catalogue-inner">
 
-                <!-- CATEGORY FILTER BUTTONS -->
+
+                <!-- CATEGORY BUTTONS -->
 
                 <div class="product-filter-bar">
 
@@ -482,23 +501,31 @@
                          aria-label="Filter products"
                          hidden>
 
-                        <button type="button" class="filter-btn"
-                                data-filter="all" aria-pressed="false">
+                        <button type="button"
+                                class="filter-btn"
+                                data-filter="all"
+                                aria-pressed="false">
                             All
                         </button>
 
-                        <button type="button" class="filter-btn"
-                                data-filter="cakes" aria-pressed="false">
+                        <button type="button"
+                                class="filter-btn"
+                                data-filter="cakes"
+                                aria-pressed="false">
                             Cakes
                         </button>
 
-                        <button type="button" class="filter-btn"
-                                data-filter="bread" aria-pressed="false">
+                        <button type="button"
+                                class="filter-btn"
+                                data-filter="bread"
+                                aria-pressed="false">
                             Bread
                         </button>
 
-                        <button type="button" class="filter-btn"
-                                data-filter="pastries" aria-pressed="false">
+                        <button type="button"
+                                class="filter-btn"
+                                data-filter="pastries"
+                                aria-pressed="false">
                             Pastries
                         </button>
 
@@ -516,21 +543,24 @@
                 <div class="products-grid">
 
 
-                    <!-- CAKES -->
+                    <!-- CATEGORY 1: CAKES -->
 
-                    <!-- PRODUCT 1 -->
 
-                    <article class="product-item" data-category="cakes">
+                    <!-- PRODUCT 1: CELEBRATION CAKE -->
+
+                    <article class="product-item"
+                             data-category="cakes">
 
                         <img class="original-photo"
-                             src="image/celebration cake.jpg"
-                             alt="Burgundy celebration cake with candle and ribbon"
+                             src="image/celebration%20cake.jpg?v=20261226"
+                             alt="Decorated celebration cake"
                              onerror="imageFallback(this)">
 
                         <h2>Celebration Cake</h2>
 
                         <p class="product-description">
-                            Elegant designs for birthdays and memorable occasions.
+                            Elegant designs for birthdays and
+                            memorable occasions.
                         </p>
 
                         <p class="product-price">
@@ -540,42 +570,50 @@
                     </article>
 
 
-                    <!-- PRODUCT 2 -->
+                    <!-- PRODUCT 2: CHOCOLATE CAKE -->
 
-                    <article class="product-item" data-category="cakes">
+                    <article class="product-item"
+                             data-category="cakes">
 
                         <img class="original-photo"
-                             src="image/chocolate cake.jpg"
-                             alt="Chocolate cake with chocolate ganache and chopped nuts"
+                             src="image/chocolate%20cake%202.jpg?v=20261226"
+                             alt="Chocolate cake"
                              onerror="imageFallback(this)">
 
                         <h2>Chocolate Cake</h2>
 
                         <p class="product-description">
-                            Rich chocolate layers with a smooth and delightful finish.
+                            Rich chocolate layers with a smooth
+                            and delightful finish.
                         </p>
 
                         <p class="product-price">
                             RM89.00
-                            <span class="price-unit">/ whole cake</span>
+
+                            <span class="price-unit">
+                                / whole cake
+                            </span>
+
                         </p>
 
                     </article>
 
 
-                    <!-- PRODUCT 3 -->
+                    <!-- PRODUCT 3: FLORAL CAKE -->
 
-                    <article class="product-item" data-category="cakes">
+                    <article class="product-item"
+                             data-category="cakes">
 
                         <img class="original-photo"
-                             src="image/floral cake.jpg"
-                             alt="Pink and purple tiered cake with floral decorations"
+                             src="image/floral%20cake.jpg?v=20261226"
+                             alt="Cake with floral decorations"
                              onerror="imageFallback(this)">
 
                         <h2>Floral Cake</h2>
 
                         <p class="product-description">
-                            Beautiful floral decorations with a romantic and elegant touch.
+                            Beautiful floral decorations with
+                            a romantic and elegant touch.
                         </p>
 
                         <p class="product-price">
@@ -585,143 +623,181 @@
                     </article>
 
 
-                    <!-- BREAD -->
+                    <!-- CATEGORY 2: BREAD -->
 
-                    <!-- PRODUCT 4 -->
 
-                    <article class="product-item" data-category="bread">
+                    <!-- PRODUCT 4: FRESH BREAD -->
+
+                    <article class="product-item"
+                             data-category="bread">
 
                         <img class="original-photo"
-                             src="image/fresh bread.jpg"
-                             alt="Freshly sliced loaf of soft white bread"
+                             src="image/fresh%20bread.jpg?v=20261226"
+                             alt="Fresh bread"
                              onerror="imageFallback(this)">
 
                         <h2>Fresh Bread</h2>
 
                         <p class="product-description">
-                            Soft and fluffy bread, perfect for breakfast and everyday enjoyment.
+                            Soft and fluffy bread, perfect for
+                            breakfast and everyday enjoyment.
                         </p>
 
                         <p class="product-price">
                             RM7.50
-                            <span class="price-unit">/ loaf</span>
+
+                            <span class="price-unit">
+                                / loaf
+                            </span>
+
                         </p>
 
                     </article>
 
 
-                    <!-- PRODUCT 5 -->
+                    <!-- PRODUCT 5: GARLIC BREAD -->
 
-                    <article class="product-item" data-category="bread">
+                    <article class="product-item"
+                             data-category="bread">
 
                         <img class="original-photo"
-                             src="image/garlic bread.jpg"
-                             alt="Golden toasted garlic bread topped with herbs"
+                             src="image/garlic%20bread%202.jpg?v=20261226"
+                             alt="Garlic bread"
                              onerror="imageFallback(this)">
 
                         <h2>Garlic Bread</h2>
 
                         <p class="product-description">
-                            Crispy golden bread with fragrant garlic, butter and herbs.
+                            Crispy golden bread with fragrant
+                            garlic, butter and herbs.
                         </p>
 
                         <p class="product-price">
                             RM6.90
-                            <span class="price-unit">/ 4 slices</span>
+
+                            <span class="price-unit">
+                                / 4 slices
+                            </span>
+
                         </p>
 
                     </article>
 
 
-                    <!-- PRODUCT 6 -->
+                    <!-- PRODUCT 6: SOFT BUN -->
 
-                    <article class="product-item" data-category="bread">
+                    <article class="product-item"
+                             data-category="bread">
 
                         <img class="original-photo"
-                             src="image/soft bun.jpg"
-                             alt="Golden soft bread buns topped with herbs"
+                             src="image/soft%20bun.jpg?v=20261226"
+                             alt="Soft bread buns"
                              onerror="imageFallback(this)">
 
                         <h2>Soft Bun</h2>
 
                         <p class="product-description">
-                            Light and fluffy buns with a golden finish, perfect for a delightful snack.
+                            Light and fluffy buns with a
+                            golden finish.
                         </p>
 
                         <p class="product-price">
                             RM6.50
-                            <span class="price-unit">/ 4 pcs</span>
+
+                            <span class="price-unit">
+                                / 4 pcs
+                            </span>
+
                         </p>
 
                     </article>
 
 
-                    <!-- PASTRIES -->
+                    <!-- CATEGORY 3: PASTRIES -->
 
-                    <!-- PRODUCT 7 -->
 
-                    <article class="product-item" data-category="pastries">
+                    <!-- PRODUCT 7: BUTTER CROISSANT -->
+
+                    <article class="product-item"
+                             data-category="pastries">
 
                         <img class="original-photo"
-                             src="image/butter croissant.jpg"
-                             alt="Golden and flaky butter croissants served on a plate"
+                             src="image/butter%20croissant.jpg?v=20261226"
+                             alt="Butter croissants"
                              onerror="imageFallback(this)">
 
                         <h2>Butter Croissant</h2>
 
                         <p class="product-description">
-                            Golden and flaky layers with a rich buttery taste.
+                            Golden and flaky layers with a
+                            rich buttery taste.
                         </p>
 
                         <p class="product-price">
                             RM6.50
-                            <span class="price-unit">/ pc</span>
+
+                            <span class="price-unit">
+                                / pc
+                            </span>
+
                         </p>
 
                     </article>
 
 
-                    <!-- PRODUCT 8 -->
+                    <!-- PRODUCT 8: FRUIT TART -->
 
-                    <article class="product-item" data-category="pastries">
+                    <article class="product-item"
+                             data-category="pastries">
 
                         <img class="original-photo"
-                             src="image/fruit tart.jpg"
-                             alt="Mini fruit tarts topped with strawberries, blueberries and kiwi"
+                             src="image/fruit%20tart%202.jpg?v=20261226"
+                             alt="Fruit tarts"
                              onerror="imageFallback(this)">
 
                         <h2>Fruit Tart</h2>
 
                         <p class="product-description">
-                            A delicate pastry topped with colourful fruits for a refreshing treat.
+                            A delicate pastry topped with
+                            colourful fruits for a refreshing treat.
                         </p>
 
                         <p class="product-price">
                             RM5.90
-                            <span class="price-unit">/ pc</span>
+
+                            <span class="price-unit">
+                                / pc
+                            </span>
+
                         </p>
 
                     </article>
 
 
-                    <!-- PRODUCT 9 -->
+                    <!-- PRODUCT 9: DANISH PASTRY -->
 
-                    <article class="product-item" data-category="pastries">
+                    <article class="product-item"
+                             data-category="pastries">
 
                         <img class="original-photo"
-                             src="image/danish pastry.jpg"
-                             alt="Golden Danish pastries with sweet fruit filling and icing"
+                             src="image/danish%20pastry.jpg?v=20261226"
+                             alt="Danish pastries"
                              onerror="imageFallback(this)">
 
                         <h2>Danish Pastry</h2>
 
                         <p class="product-description">
-                            Delicious layered pastry with sweet fruit filling and a golden finish.
+                            Delicious layered pastry with sweet
+                            fruit filling and a golden finish.
                         </p>
 
                         <p class="product-price">
                             RM7.50
-                            <span class="price-unit">/ pc</span>
+
+                            <span class="price-unit">
+                                / pc
+                            </span>
+
                         </p>
 
                     </article>
@@ -732,8 +808,9 @@
                 <!-- PRICE DISCLAIMER -->
 
                 <p class="price-note">
-                    *Product prices are illustrative estimates for this academic project.
-                    Please contact the bakery for actual prices and availability.
+                    *Product prices are illustrative estimates
+                    for this academic project. Please contact
+                    the bakery for actual prices and availability.
                 </p>
 
             </div>
@@ -752,8 +829,9 @@
                     <h2>Explore more categories</h2>
 
                     <p>
-                        Discover our selection of cakes, breads and pastries
-                        for everyday treats and special celebrations.
+                        Discover our selection of cakes, breads
+                        and pastries for everyday treats and
+                        special celebrations.
                     </p>
 
                 </div>
@@ -775,9 +853,12 @@
 
         <section class="products-enquiry">
 
-            <h2>Something sweet for your special day.</h2>
+            <h2>
+                Something sweet for your special day.
+            </h2>
 
-            <a href="contact.html" class="products-button">
+            <a href="contact.html"
+               class="products-button">
 
                 Make an Enquiry
 
@@ -805,18 +886,24 @@
             <div class="footer-links">
 
                 <a href="index.html">Home</a>
+
                 <a href="about.html">About Us</a>
-                <a href="products.html" aria-current="page">Products</a>
+
+                <a href="products.html"
+                   aria-current="page">Products</a>
+
                 <a href="news.html">News</a>
+
                 <a href="contact.html">Contact</a>
 
             </div>
 
             <p class="disclaimer">
 
-                Disclaimer: This website is developed for educational
-                purposes only as part of an academic project (IMD318).
-                It is not an official website of Fairy Cake &amp; Pastry.
+                Disclaimer: This website is developed for
+                educational purposes only as part of an
+                academic project (IMD318). It is not an
+                official website of Fairy Cake &amp; Pastry.
 
             </p>
 
@@ -830,24 +917,34 @@
     <script>
 
         const filterButtons =
-            document.querySelectorAll('#fairy-products .filter-btn');
+            document.querySelectorAll(
+                '#fairy-products .filter-btn'
+            );
 
         const productItems =
-            document.querySelectorAll('#fairy-products .product-item');
+            document.querySelectorAll(
+                '#fairy-products .product-item'
+            );
 
         const showing =
             document.getElementById('showing');
 
         const categoryNames = {
+
             all: 'All Products',
+
             cakes: 'Cakes',
+
             bread: 'Bread',
+
             pastries: 'Pastries'
+
         };
+
 
         function filterProducts(category) {
 
-            productItems.forEach(function(product) {
+            productItems.forEach(product => {
 
                 product.hidden =
                     category !== 'all' &&
@@ -855,12 +952,15 @@
 
             });
 
-            filterButtons.forEach(function(button) {
+            filterButtons.forEach(button => {
 
                 const active =
                     button.dataset.filter === category;
 
-                button.classList.toggle('active', active);
+                button.classList.toggle(
+                    'active',
+                    active
+                );
 
                 button.setAttribute(
                     'aria-pressed',
@@ -874,9 +974,10 @@
 
         }
 
-        filterButtons.forEach(function(button) {
 
-            button.addEventListener('click', function() {
+        filterButtons.forEach(button => {
+
+            button.addEventListener('click', () => {
 
                 filterProducts(button.dataset.filter);
 
@@ -884,20 +985,29 @@
 
         });
 
+
         document.getElementById('view-all')
-            .addEventListener('click', function(event) {
+            .addEventListener('click', event => {
 
                 event.preventDefault();
 
                 filterProducts('all');
 
                 document.getElementById('products')
-                    .scrollIntoView({ behavior: 'smooth' });
+                    .scrollIntoView({
+
+                        behavior: 'smooth'
+
+                    });
 
             });
 
+
         document.querySelector('.product-filters')
             .hidden = false;
+
+
+        // Display Cakes first.
 
         filterProducts('cakes');
 
