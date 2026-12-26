@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -149,6 +148,7 @@
 
         #fairy-products .product-item {
             display: block;
+            width: 100%;
             min-width: 0;
             height: auto;
             background: #FFFFFF;
@@ -157,19 +157,18 @@
 
 
         /* ====================================
-           ORIGINAL PRODUCT IMAGE DIMENSIONS
-           JPEG IMAGES
-           NO FIXED HEIGHT
-           NO FIXED RATIO
+           CORRECTED PRODUCT IMAGE SIZE
+           EQUAL WIDTH FOR ALL IMAGES
+           ORIGINAL ASPECT RATIO
            NO CROPPING
-           NO ZOOM
+           NO FIXED HEIGHT
         ==================================== */
 
         #fairy-products .product-item img.original-photo {
             display: block !important;
             position: static !important;
 
-            width: auto !important;
+            width: 100% !important;
             height: auto !important;
 
             max-width: 100% !important;
@@ -444,18 +443,13 @@
 
 <body>
 
-    <!-- ====================================
-         STANDARDIZED HEADER
-    ==================================== -->
+    <!-- STANDARDIZED HEADER -->
 
     <header>
 
         <div class="logo">
-
             <h1>Fairy</h1>
-
             <p>CAKE &amp; PASTRY</p>
-
         </div>
 
         <nav id="main-nav" aria-label="Main navigation">
@@ -466,9 +460,7 @@
 
             <a href="products.html"
                class="active"
-               aria-current="page">
-                Products
-            </a>
+               aria-current="page">Products</a>
 
             <a href="news.html">News &amp; Promotions</a>
 
@@ -482,9 +474,7 @@
     <main id="fairy-products" class="products-page">
 
 
-        <!-- ====================================
-             STANDARDIZED PRODUCTS BANNER
-        ==================================== -->
+        <!-- STANDARDIZED PRODUCTS BANNER -->
 
         <section class="products-banner">
 
@@ -501,9 +491,7 @@
         </section>
 
 
-        <!-- ====================================
-             PRODUCTS CATALOGUE
-        ==================================== -->
+        <!-- PRODUCTS CATALOGUE -->
 
         <section class="products-catalogue"
                  id="products"
@@ -512,7 +500,7 @@
             <div class="catalogue-inner">
 
 
-                <!-- CATEGORY FILTER BUTTONS -->
+                <!-- CATEGORY BUTTONS -->
 
                 <div class="product-filter-bar">
 
@@ -563,9 +551,7 @@
                 <div class="products-grid">
 
 
-                    <!-- ====================================
-                         CATEGORY 1: CAKES
-                    ==================================== -->
+                    <!-- CATEGORY 1: CAKES -->
 
 
                     <!-- PRODUCT 1: CELEBRATION CAKE -->
@@ -608,13 +594,10 @@
                         </p>
 
                         <p class="product-price">
-
                             RM89.00
-
                             <span class="price-unit">
                                 / whole cake
                             </span>
-
                         </p>
 
                     </article>
@@ -643,9 +626,7 @@
                     </article>
 
 
-                    <!-- ====================================
-                         CATEGORY 2: BREAD
-                    ==================================== -->
+                    <!-- CATEGORY 2: BREAD -->
 
 
                     <!-- PRODUCT 4: FRESH BREAD -->
@@ -665,13 +646,10 @@
                         </p>
 
                         <p class="product-price">
-
                             RM7.50
-
                             <span class="price-unit">
                                 / loaf
                             </span>
-
                         </p>
 
                     </article>
@@ -694,13 +672,10 @@
                         </p>
 
                         <p class="product-price">
-
                             RM6.90
-
                             <span class="price-unit">
                                 / 4 slices
                             </span>
-
                         </p>
 
                     </article>
@@ -723,21 +698,16 @@
                         </p>
 
                         <p class="product-price">
-
                             RM6.50
-
                             <span class="price-unit">
                                 / 4 pcs
                             </span>
-
                         </p>
 
                     </article>
 
 
-                    <!-- ====================================
-                         CATEGORY 3: PASTRIES
-                    ==================================== -->
+                    <!-- CATEGORY 3: PASTRIES -->
 
 
                     <!-- PRODUCT 7: BUTTER CROISSANT -->
@@ -757,13 +727,10 @@
                         </p>
 
                         <p class="product-price">
-
                             RM6.50
-
                             <span class="price-unit">
                                 / pc
                             </span>
-
                         </p>
 
                     </article>
@@ -786,13 +753,10 @@
                         </p>
 
                         <p class="product-price">
-
                             RM5.90
-
                             <span class="price-unit">
                                 / pc
                             </span>
-
                         </p>
 
                     </article>
@@ -815,13 +779,10 @@
                         </p>
 
                         <p class="product-price">
-
                             RM7.50
-
                             <span class="price-unit">
                                 / pc
                             </span>
-
                         </p>
 
                     </article>
@@ -832,11 +793,9 @@
                 <!-- PRICE DISCLAIMER -->
 
                 <p class="price-note">
-
                     *Product prices are illustrative estimates
                     for this academic project. Please contact
                     the bakery for actual prices and availability.
-
                 </p>
 
             </div>
@@ -844,9 +803,7 @@
         </section>
 
 
-        <!-- ====================================
-             EXPLORE MORE CATEGORIES
-        ==================================== -->
+        <!-- EXPLORE MORE CATEGORIES -->
 
         <section class="products-explore">
 
@@ -877,9 +834,7 @@
         </section>
 
 
-        <!-- ====================================
-             ENQUIRY SECTION
-        ==================================== -->
+        <!-- ENQUIRY SECTION -->
 
         <section class="products-enquiry">
 
@@ -899,9 +854,7 @@
     </main>
 
 
-    <!-- ====================================
-         STANDARDIZED FOOTER
-    ==================================== -->
+    <!-- STANDARDIZED FOOTER -->
 
     <footer class="site-footer">
 
@@ -922,9 +875,7 @@
                 <a href="about.html">About Us</a>
 
                 <a href="products.html"
-                   aria-current="page">
-                    Products
-                </a>
+                   aria-current="page">Products</a>
 
                 <a href="news.html">News</a>
 
@@ -946,9 +897,7 @@
     </footer>
 
 
-    <!-- ====================================
-         JAVASCRIPT PRODUCT FILTER
-    ==================================== -->
+    <!-- JAVASCRIPT PRODUCT FILTER -->
 
     <script>
 
@@ -978,8 +927,6 @@
         };
 
 
-        // Display products according to selected category.
-
         function filterProducts(category) {
 
             productItems.forEach(product => {
@@ -989,9 +936,6 @@
                     product.dataset.category !== category;
 
             });
-
-
-            // Update selected category button.
 
             filterButtons.forEach(button => {
 
@@ -1010,16 +954,11 @@
 
             });
 
-
-            // Update category information.
-
             showing.textContent =
                 'Showing: ' + categoryNames[category];
 
         }
 
-
-        // Category button interaction.
 
         filterButtons.forEach(button => {
 
@@ -1031,8 +970,6 @@
 
         });
 
-
-        // View All Products button.
 
         document.getElementById('view-all')
             .addEventListener('click', event => {
@@ -1050,8 +987,6 @@
 
             });
 
-
-        // Display category buttons.
 
         document.querySelector('.product-filters')
             .hidden = false;
