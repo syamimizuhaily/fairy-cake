@@ -17,7 +17,7 @@ This website is developed by the following team members:
 
 ## 3. Live Website
 
-**Live Site:** [fairycakeandpastry.free.nf]
+**Live Site:** [https://fairycakeandpastry.free.nf/]
 
 **GitHub Repository Webiste:** [https://github.com/syamimizuhaily/fairy-cake]
 
