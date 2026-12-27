@@ -1,4 +1,3 @@
-
 /* =========================
    1. MAIN CONTENT
 ========================= */
@@ -31,7 +30,19 @@ section {
     flex-direction: column;
     justify-content: center;
     padding: 50px 7%;
-   box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.hero-content h1,
+.hero-content h2 {
+    color: #47092A;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #4d3b43;
+    line-height: 1.7;
 }
 
 .hero-picture {
@@ -149,6 +160,7 @@ section {
 }
 
 .product-card img {
+    display: block;
     width: 100%;
     height: 250px;
     object-fit: cover;
@@ -237,29 +249,68 @@ section {
    8. RESPONSIVE DESIGN
 ========================= */
 
-@media (max-width: 768px) {
+/* Tablet and Mobile */
+@media screen and (max-width: 768px) {
 
+    /* Hero Banner */
     .hero-section {
         flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+        gap: 25px;
         text-align: center;
-        padding: 45px 7%;
+        box-sizing: border-box;
     }
 
+    .hero-content {
+        width: 100%;
+        max-width: 600px;
+        padding: 0;
+        margin: 0 auto;
+        align-items: center;
+        box-sizing: border-box;
+    }
+
+    .hero-content h1,
     .hero-content h2 {
         font-size: 32px;
+        line-height: 1.3;
+        margin-bottom: 15px;
+        text-align: center;
     }
 
     .hero-content p {
+        font-size: 16px;
+        line-height: 1.6;
+        max-width: 550px;
         margin: 0 auto;
+        text-align: center;
+    }
+
+    .hero-picture {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 0;
     }
 
     .hero-image {
+        display: block;
+        width: 100%;
         height: 300px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 10px;
     }
 
+    /* About Section */
     .about-home-content {
         flex-direction: column;
         text-align: center;
+        gap: 20px;
     }
 
     .content-image {
@@ -267,26 +318,38 @@ section {
         height: 280px;
     }
 
+    /* Product and Feature Cards */
     .product-container,
     .card-container {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 500px) {
+/* Small Mobile Devices */
+@media screen and (max-width: 500px) {
 
+    /* Hero Banner */
     .hero-section {
         padding: 35px 20px;
+        gap: 20px;
     }
 
+    .hero-content h1,
     .hero-content h2 {
         font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+        line-height: 1.6;
     }
 
     .hero-image {
         height: 230px;
     }
 
+    /* Home Sections */
     .home-about,
     .featured-section,
     .why-choose {
@@ -314,8 +377,9 @@ section {
 }
 
 /* =========================
-   9. HOME PAGE DISCLAIMER 
+   9. HOME PAGE DISCLAIMER
 ========================= */
+
 footer .disclaimer {
     display: block;
     color: #FBDEEA;
@@ -323,5 +387,4 @@ footer .disclaimer {
     text-align: center;
     margin-top: 15px;
     line-height: 1.6;
-   }
 }
