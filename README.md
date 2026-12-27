@@ -17,7 +17,7 @@ This website is developed by the following team members:
 
 ## 3. Live Website
 
-**Live Site:** [[Insert your GitHub Pages URL]
+**Live Site:** [fairycakeandpastry.free.nf]
 
 **GitHub Repository Webiste:** [https://github.com/syamimizuhaily/fairy-cake]
 
@@ -40,9 +40,5 @@ The website consists of five main pages:
 - Product and promotional displays.
 - Interactive functionality using JavaScript.
 
-## 5. Known Limitations
 
-- The website is a demonstration project and does not include a complete e-commerce system.
-- The contact form does not provide a fully integrated customer enquiry management system.
-- Some website content and images are used for educational and demonstration purposes.
 
